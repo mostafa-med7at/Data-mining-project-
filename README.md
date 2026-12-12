@@ -232,11 +232,4 @@ python "Market Basket Analysis/apriori_rules.py"
    - **Basket `["PINK REGENCY TEACUP AND SAUCER"]`** → Recommends `GREEN REGENCY TEACUP AND SAUCER` (`Confidence: 0.8261`, `Lift: 16.13`), `ROSES REGENCY TEACUP AND SAUCER` (`Confidence: 0.7817`, `Lift: 14.51`).
    - **Basket `["ALARM CLOCK BAKELIKE GREEN"]`** → Recommends `ALARM CLOCK BAKELIKE RED` (`Confidence: 0.6531`, `Lift: 12.29`), `ALARM CLOCK BAKELIKE PINK` (`Confidence: 0.4265`, `Lift: 10.77`).
 
----
 
-## Team Members
-
-- **[Team Member 1 Name]** — Regression: Car Price Prediction
-- **[Team Member 2 Name]** — Classification: Heart Disease Prediction
-- **[Team Member 3 Name]** — Association Rules: Market Basket Analysis
-- **[Team Member 4 Name]** — Integration, Documentation & Presentation *(add/remove rows as needed)*
