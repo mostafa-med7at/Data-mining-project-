@@ -1,0 +1,62 @@
+Patient ID,Actual_Code,Actual_Label,LR_Pred,LR_Prob,LR_Status,DT_Pred,DT_Prob,DT_Status,RF_Pred,RF_Prob,RF_Status
+P-001,0,No Heart Disease,0,0.1909,Correct,0,0.0,Correct,0,0.2088,Correct
+P-002,0,No Heart Disease,0,0.462,Correct,1,0.8333,Incorrect,1,0.5555,Incorrect
+P-003,0,No Heart Disease,0,0.0273,Correct,0,0.12,Correct,0,0.0778,Correct
+P-004,0,No Heart Disease,0,0.0419,Correct,0,0.0,Correct,0,0.0765,Correct
+P-005,0,No Heart Disease,0,0.2482,Correct,0,0.2143,Correct,0,0.4015,Correct
+P-006,0,No Heart Disease,0,0.032,Correct,0,0.12,Correct,0,0.1722,Correct
+P-007,0,No Heart Disease,0,0.1519,Correct,1,0.5714,Incorrect,0,0.2807,Correct
+P-008,0,No Heart Disease,0,0.2995,Correct,0,0.125,Correct,0,0.3676,Correct
+P-009,1,Heart Disease,1,0.7573,Correct,1,0.8571,Correct,1,0.6267,Correct
+P-010,0,No Heart Disease,0,0.2303,Correct,0,0.12,Correct,0,0.3239,Correct
+P-011,1,Heart Disease,1,0.9142,Correct,1,1.0,Correct,1,0.8093,Correct
+P-012,0,No Heart Disease,0,0.0365,Correct,0,0.0,Correct,0,0.0954,Correct
+P-013,0,No Heart Disease,0,0.0327,Correct,0,0.0,Correct,0,0.0722,Correct
+P-014,1,Heart Disease,1,0.975,Correct,1,1.0,Correct,1,0.6145,Correct
+P-015,1,Heart Disease,1,0.9233,Correct,1,1.0,Correct,1,0.9169,Correct
+P-016,1,Heart Disease,1,0.9489,Correct,1,0.8333,Correct,1,0.8246,Correct
+P-017,1,Heart Disease,1,0.7891,Correct,1,0.6,Correct,1,0.5804,Correct
+P-018,0,No Heart Disease,0,0.4152,Correct,1,0.5714,Incorrect,0,0.4879,Correct
+P-019,1,Heart Disease,1,0.8536,Correct,0,0.4,Incorrect,1,0.5385,Correct
+P-020,1,Heart Disease,1,0.9333,Correct,1,1.0,Correct,1,0.9383,Correct
+P-021,0,No Heart Disease,1,0.6843,Incorrect,1,1.0,Incorrect,1,0.6715,Incorrect
+P-022,0,No Heart Disease,0,0.0471,Correct,0,0.3182,Correct,0,0.1716,Correct
+P-023,1,Heart Disease,1,0.849,Correct,1,1.0,Correct,1,0.9308,Correct
+P-024,0,No Heart Disease,1,0.6528,Incorrect,0,0.125,Correct,0,0.2923,Correct
+P-025,1,Heart Disease,1,0.6178,Correct,0,0.12,Incorrect,1,0.555,Correct
+P-026,0,No Heart Disease,0,0.0333,Correct,0,0.12,Correct,0,0.0905,Correct
+P-027,0,No Heart Disease,0,0.0439,Correct,1,0.5714,Incorrect,0,0.1452,Correct
+P-028,1,Heart Disease,1,0.9585,Correct,1,1.0,Correct,1,0.8188,Correct
+P-029,0,No Heart Disease,0,0.2089,Correct,0,0.0,Correct,0,0.2089,Correct
+P-030,1,Heart Disease,1,0.8357,Correct,1,1.0,Correct,1,0.7705,Correct
+P-031,0,No Heart Disease,0,0.2778,Correct,1,0.5556,Incorrect,0,0.3409,Correct
+P-032,1,Heart Disease,1,0.8942,Correct,1,0.8333,Correct,1,0.8072,Correct
+P-033,1,Heart Disease,1,0.7699,Correct,1,0.8333,Correct,1,0.6575,Correct
+P-034,0,No Heart Disease,0,0.4961,Correct,1,0.5556,Incorrect,1,0.5052,Incorrect
+P-035,0,No Heart Disease,0,0.1726,Correct,0,0.0,Correct,0,0.1737,Correct
+P-036,1,Heart Disease,1,0.941,Correct,1,0.8571,Correct,1,0.7242,Correct
+P-037,0,No Heart Disease,0,0.1064,Correct,0,0.0,Correct,0,0.2104,Correct
+P-038,1,Heart Disease,0,0.1217,Incorrect,0,0.3182,Incorrect,0,0.2345,Incorrect
+P-039,0,No Heart Disease,0,0.0479,Correct,0,0.0,Correct,0,0.0708,Correct
+P-040,1,Heart Disease,1,0.7429,Correct,0,0.3333,Incorrect,1,0.6652,Correct
+P-041,0,No Heart Disease,1,0.9646,Incorrect,1,1.0,Incorrect,1,0.835,Incorrect
+P-042,1,Heart Disease,1,0.996,Correct,1,1.0,Correct,1,0.9784,Correct
+P-043,1,Heart Disease,1,0.9763,Correct,1,1.0,Correct,1,0.8457,Correct
+P-044,1,Heart Disease,1,0.9251,Correct,1,1.0,Correct,1,0.9105,Correct
+P-045,0,No Heart Disease,0,0.2673,Correct,0,0.2143,Correct,0,0.2487,Correct
+P-046,0,No Heart Disease,0,0.0315,Correct,0,0.12,Correct,0,0.1146,Correct
+P-047,1,Heart Disease,1,0.866,Correct,1,1.0,Correct,1,0.9627,Correct
+P-048,0,No Heart Disease,0,0.0376,Correct,0,0.12,Correct,0,0.0897,Correct
+P-049,1,Heart Disease,1,0.9962,Correct,1,0.8571,Correct,1,0.7658,Correct
+P-050,0,No Heart Disease,0,0.3901,Correct,0,0.2143,Correct,0,0.4909,Correct
+P-051,0,No Heart Disease,0,0.0271,Correct,0,0.0,Correct,0,0.0483,Correct
+P-052,1,Heart Disease,1,0.9679,Correct,1,1.0,Correct,1,0.9828,Correct
+P-053,0,No Heart Disease,1,0.6345,Incorrect,1,0.6,Incorrect,1,0.5065,Incorrect
+P-054,0,No Heart Disease,0,0.0842,Correct,0,0.0,Correct,0,0.1017,Correct
+P-055,1,Heart Disease,0,0.2666,Incorrect,0,0.12,Incorrect,0,0.3766,Incorrect
+P-056,1,Heart Disease,1,0.9136,Correct,1,1.0,Correct,1,0.9223,Correct
+P-057,1,Heart Disease,1,0.9956,Correct,1,0.8333,Correct,1,0.7998,Correct
+P-058,1,Heart Disease,1,0.7358,Correct,1,0.5714,Correct,1,0.5705,Correct
+P-059,0,No Heart Disease,0,0.0175,Correct,0,0.0,Correct,0,0.0412,Correct
+P-060,0,No Heart Disease,0,0.0668,Correct,0,0.2,Correct,0,0.1115,Correct
+P-061,1,Heart Disease,1,0.9891,Correct,1,1.0,Correct,1,0.7283,Correct

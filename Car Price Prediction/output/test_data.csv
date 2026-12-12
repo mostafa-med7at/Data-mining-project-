@@ -1,0 +1,803 @@
+brand,model,fuel_type,engine,transmission,ext_col,int_col,accident,clean_title,model_year,milage,price
+Porsche,Taycan Base,,Electric,2-Speed Automatic,Gentian Blue Metallic,Black,None reported,,2021,6785,108900
+Porsche,Cayman GTS,Gasoline,340.0HP 3.4L Flat 6 Cylinder Engine Gasoline Fuel,7-Speed A/T,Silver,,None reported,Yes,2015,11500,72000
+Ford,Transit-350 Base,Gasoline,310.0HP 3.5L V6 Cylinder Engine Gasoline Fuel,A/T,White,Black,None reported,Yes,2020,19400,58000
+Tesla,Model X Plaid,,1020.0HP Electric Motor Electric Fuel System,A/T,White,White,None reported,Yes,2022,15000,95999
+Lexus,IS 250 Base,Gasoline,204.0HP 2.5L V6 Cylinder Engine Gasoline Fuel,6-Speed A/T,Gray,Beige,At least 1 accident or damage reported,Yes,2011,107818,11400
+Chevrolet,Silverado 2500 LT,E85 Flex Fuel,360.0HP 6.0L 8 Cylinder Engine Flex Fuel Capability,6-Speed A/T,White,Black,None reported,Yes,2016,84421,36800
+Land,Rover Range Rover Sport SVR,Gasoline,575.0HP 5.0L 8 Cylinder Engine Gasoline Fuel,Transmission w/Dual Shift Mode,Silver,White,None reported,Yes,2018,56006,59000
+Chevrolet,Silverado 2500 LT,E85 Flex Fuel,360.0HP 6.0L 8 Cylinder Engine Flex Fuel Capability,A/T,Brown,Black,None reported,Yes,2015,122770,27499
+Land,Rover Range Rover Sport Supercharged HSE,Gasoline,340.0HP 3.0L V6 Cylinder Engine Gasoline Fuel,A/T,Brown,Brown,None reported,Yes,2016,49799,37500
+Ford,F-250 Platinum,E85 Flex Fuel,385.0HP 6.2L 8 Cylinder Engine Flex Fuel Capability,6-Speed A/T,Beige,Black,At least 1 accident or damage reported,Yes,2017,22000,53000
+Cadillac,XTS Luxury,Gasoline,304.0HP 3.6L V6 Cylinder Engine Gasoline Fuel,A/T,Black,Beige,At least 1 accident or damage reported,Yes,2019,54002,22500
+Lexus,GX 470 Base,Gasoline,263.0HP 4.7L 8 Cylinder Engine Gasoline Fuel,5-Speed A/T,White,Gray,None reported,Yes,2007,116600,19975
+Volkswagen,Eos 2.0T,Gasoline,200.0HP 2.0L 4 Cylinder Engine Gasoline Fuel,6-Speed A/T,Blue,White,None reported,Yes,2007,59700,10000
+Toyota,Tacoma SR5,Gasoline,3.5L V6 24V PDI DOHC,6-Speed Automatic,Red,Gray,At least 1 accident or damage reported,Yes,2018,25083,34955
+Toyota,Tundra Platinum,Gasoline,381.0HP 5.7L 8 Cylinder Engine Gasoline Fuel,6-Speed A/T,Gray,Black,None reported,Yes,2018,66000,51000
+Volkswagen,Routan SE,Gasoline,283.0HP 3.6L V6 Cylinder Engine Gasoline Fuel,6-Speed A/T,Black,Gray,None reported,Yes,2012,123815,5000
+Mazda,Mazda6 Grand Touring,Gasoline,2.5L I4 16V GDI DOHC Turbo,6-Speed Automatic,Deep Crystal Blue Mica,Black,None reported,,2020,35902,22966
+Land,Rover Range Rover HSE SWB,Hybrid,395.0HP 3.0L Straight 6 Cylinder Engine Gasoline/Mild Electric Hybrid,A/T,Silver,Black,None reported,Yes,2020,16000,75500
+Buick,Rainier CXL,Gasoline,275.0HP 4.2L Straight 6 Cylinder Engine Gasoline Fuel,A/T,White,Beige,At least 1 accident or damage reported,Yes,2005,147589,2800
+Acura,MDX Touring,Gasoline,260.0HP 3.5L V6 Cylinder Engine Gasoline Fuel,A/T,Silver,Black,At least 1 accident or damage reported,Yes,2003,165000,4000
+Toyota,Tacoma Base,Gasoline,159.0HP 2.7L 4 Cylinder Engine Gasoline Fuel,M/T,Brown,Silver,None reported,Yes,2009,48750,17900
+Tesla,Model 3 Performance,,455.0HP Electric Motor Electric Fuel System,1-Speed A/T,Silver,White,None reported,Yes,2020,45468,45999
+Mazda,MX-5 Miata Sport,Gasoline,158.0HP 2.0L 4 Cylinder Engine Gasoline Fuel,Transmission w/Dual Shift Mode,Blue,Black,None reported,Yes,2008,39800,13250
+RAM,2500 Tradesman,Gasoline,410.0HP 6.4L 8 Cylinder Engine Gasoline Fuel,8-Speed A/T,Red,Black,None reported,Yes,2022,1300,48000
+Ford,Ranger XLT SuperCab,Gasoline,207.0HP 4.0L V6 Cylinder Engine Gasoline Fuel,5-Speed A/T,Gold,Beige,At least 1 accident or damage reported,Yes,2002,192100,6450
+Mazda,Mazda6 Grand Touring Reserve,Gasoline,227.0HP 2.5L 4 Cylinder Engine Gasoline Fuel,6-Speed A/T,Black,Black,None reported,Yes,2019,41997,24995
+Ford,Fusion SE,Gasoline,175.0HP 2.5L 4 Cylinder Engine Gasoline Fuel,A/T,Blue,Beige,None reported,Yes,2014,80800,10000
+Land,Rover Range Rover 5.0L Supercharged Autobiography,Gasoline,510.0HP 5.0L 8 Cylinder Engine Gasoline Fuel,8-Speed A/T,Black,Brown,None reported,Yes,2016,56000,49900
+Mercedes-Benz,Sprinter 2500,Diesel,188.0HP 3.0L V6 Cylinder Engine Diesel Fuel,A/T,White,,At least 1 accident or damage reported,Yes,2012,100245,24000
+Land,Rover Range Rover 3.0L Supercharged HSE,Gasoline,380.0HP 3.0L V6 Cylinder Engine Gasoline Fuel,A/T,White,Beige,At least 1 accident or damage reported,Yes,2017,55000,58000
+RAM,ProMaster 2500 High Roof,Gasoline,280.0HP 3.6L V6 Cylinder Engine Gasoline Fuel,6-Speed A/T,White,Gray,None reported,Yes,2018,10339,36990
+Kia,Telluride S,Gasoline,3.8L V6 24V GDI DOHC,8-Speed Automatic,Sangria Red,Black,None reported,,2020,74026,32913
+Jeep,Wrangler Sport,Gasoline,181.0HP 4.0L Straight 6 Cylinder Engine Gasoline Fuel,5-Speed M/T,Green,Gray,At least 1 accident or damage reported,Yes,1997,131000,5500
+Lexus,GX 460 Base,Gasoline,301.0HP 4.6L 8 Cylinder Engine Gasoline Fuel,A/T,Black,Beige,At least 1 accident or damage reported,Yes,2012,167000,19470
+Lincoln,MKC Base,Gasoline,240.0HP 2.0L 4 Cylinder Engine Gasoline Fuel,6-Speed A/T,White,Black,At least 1 accident or damage reported,Yes,2015,95000,14900
+BMW,M5 Base,Gasoline,500.0HP 5.0L 10 Cylinder Engine Gasoline Fuel,7-Speed A/T,Silver,Silver,None reported,Yes,2008,77750,21000
+Jeep,Wrangler Unlimited X,Gasoline,202.0HP 3.8L V6 Cylinder Engine Gasoline Fuel,A/T,Yellow,Gray,None reported,Yes,2008,136731,15900
+Porsche,Cayenne Turbo,Gasoline,4.0L V8 32V GDI DOHC Twin Turbo,8-Speed Automatic,Quartzite Grey Metallic,Black,None reported,,2020,39611,89900
+Nissan,350Z Enthusiast,Gasoline,287.0HP 3.5L V6 Cylinder Engine Gasoline Fuel,6-Speed M/T,Purple,,None reported,Yes,2003,74000,11000
+Hummer,H3 Base,Gasoline,242.0HP 3.7L 5 Cylinder Engine Gasoline Fuel,A/T,White,Black,None reported,Yes,2007,101750,12900
+Dodge,Grand Caravan R/T,E85 Flex Fuel,283.0HP 3.6L V6 Cylinder Engine Flex Fuel Capability,6-Speed A/T,Red,Black,None reported,Yes,2013,43000,35000
+INFINITI,QX60 AUTOGRAPH,Gasoline,295.0HP 3.5L V6 Cylinder Engine Gasoline Fuel,9-Speed A/T,Gold,Brown,None reported,Yes,2022,6000,57999
+Porsche,Cayman S,Gasoline,3.4L H6 24V MPFI DOHC,5-Speed Automatic,Black,Black / Stone Grey,None reported,Yes,2006,31075,36250
+Nissan,GT-R Premium,Gasoline,3.8L V6 24V MPFI DOHC Twin Turbo,6-Speed Automatic with Auto-Shift,Bayside Blue,Gray,None reported,Yes,2021,22185,131999
+BMW,650 i,Gasoline,360.0HP 4.8L 8 Cylinder Engine Gasoline Fuel,A/T,Black,Black,None reported,Yes,2009,35000,18500
+Jeep,Wrangler 80th Anniversary,Hybrid,285.0HP 3.6L V6 Cylinder Engine Gasoline/Mild Electric Hybrid,8-Speed A/T,Red,Black,None reported,Yes,2021,27000,37500
+Lexus,RX 450h Base,Hybrid,295.0HP 3.5L V6 Cylinder Engine Gas/Electric Hybrid,A/T,Black,Black,None reported,Yes,2012,239000,7000
+Acura,TL 3.7,Gasoline,305.0HP 3.7L V6 Cylinder Engine Gasoline Fuel,A/T,Black,Black,At least 1 accident or damage reported,Yes,2012,70000,15051
+Mercedes-Benz,SL-Class SL 550,Gasoline,429.0HP 4.6L 8 Cylinder Engine Gasoline Fuel,Transmission w/Dual Shift Mode,Black,Black,At least 1 accident or damage reported,Yes,2013,115000,36000
+Mercedes-Benz,AMG GL AMG GL 63 4MATIC,Gasoline,550.0HP 5.5L 8 Cylinder Engine Gasoline Fuel,Transmission w/Dual Shift Mode,Black,Brown,None reported,Yes,2016,69000,36500
+Mercedes-Benz,GLE 350 Base 4MATIC,Gasoline,255.0HP 2.0L 4 Cylinder Engine Gasoline Fuel,9-Speed A/T,Black,Black,None reported,Yes,2020,24108,56000
+Kia,Niro EX,Hybrid,1.6L I4 16V GDI DOHC Hybrid,Automatic,Snow White Pearl,Charcoal,None reported,,2023,7578,31113
+Land,Rover Range Rover P525 Westminster,Gasoline,5.0L V8 32V GDI DOHC Supercharged,8-Speed Automatic,Gray,Ebony,None reported,,2021,22270,89900
+Toyota,Camry Solara SLE,Gasoline,210.0HP 3.3L V6 Cylinder Engine Gasoline Fuel,5-Speed A/T,Blue,Beige,At least 1 accident or damage reported,Yes,2008,73000,11500
+Lotus,Evora 400 Base,Gasoline,400.0HP 3.5L V6 Cylinder Engine Gasoline Fuel,6-Speed M/T,Silver,Red,None reported,Yes,2017,19650,69250
+Audi,Q5 3.0 TDI Premium Plus,Diesel,240.0HP 3.0L V6 Cylinder Engine Diesel Fuel,8-Speed A/T,Black,Black,At least 1 accident or damage reported,Yes,2014,55564,22500
+Toyota,Tacoma SR,Gasoline,278.0HP 3.5L V6 Cylinder Engine Gasoline Fuel,A/T,Black,Gray,None reported,Yes,2022,5020,36500
+Lexus,RX 350 Base,Gasoline,295.0HP 3.5L V6 Cylinder Engine Gasoline Fuel,8-Speed A/T,Beige,Beige,At least 1 accident or damage reported,Yes,2021,5040,48900
+Rivian,R1S Adventure Package,,835.0HP Electric Motor Electric Fuel System,A/T,Gray,Gray,None reported,Yes,2023,2500,91000
+Jeep,Wrangler Sport,Gasoline,2.0L I4 16V GDI DOHC Turbo,8-Speed Automatic,Black Clearcoat,Black,None reported,,2018,23399,28999
+BMW,M240 i xDrive,Gasoline,382.0HP 3.0L Straight 6 Cylinder Engine Gasoline Fuel,A/T,Purple,Black,None reported,Yes,2022,2010,55000
+RAM,1500 Limited,Hybrid,395.0HP 5.7L 8 Cylinder Engine Gasoline/Mild Electric Hybrid,A/T,Silver,Black,None reported,Yes,2019,87768,44000
+Ford,Expedition Max XLT,Gasoline,3.5L V6 24V PDI DOHC Twin Turbo,10-Speed Automatic,Blue,Ebony,None reported,Yes,2021,84351,42691
+Ford,Expedition Limited,Gasoline,3.5L V6 24V PDI DOHC Twin Turbo,10-Speed Automatic,Magnetic Metallic,Ebony,None reported,,2021,29830,55329
+BMW,Z3 3.0i Roadster,Gasoline,225.0HP 3.0L Straight 6 Cylinder Engine Gasoline Fuel,5-Speed M/T,Black,Beige,None reported,Yes,2001,103990,10500
+Chevrolet,Suburban LTZ,Gasoline,5.3L V8 16V GDI OHV,6-Speed Automatic,Tungsten Metallic,Cocoa / Dune,,,2016,135484,29748
+Honda,CR-V EX,Gasoline,160.0HP 2.4L 4 Cylinder Engine Gasoline Fuel,A/T,Brown,Beige,At least 1 accident or damage reported,Yes,2004,156350,3990
+Nissan,Armada Platinum,Gasoline,400.0HP 5.6L 8 Cylinder Engine Gasoline Fuel,7-Speed A/T,Red,Beige,None reported,Yes,2022,8400,59950
+Ford,Transit-350 XLT,E85 Flex Fuel,275.0HP 3.5L V6 Cylinder Engine Flex Fuel Capability,A/T,White,Gray,None reported,Yes,2021,48000,57000
+Mercedes-Benz,AMG S 63 Base 4MATIC,Gasoline,577.0HP 5.5L 8 Cylinder Engine Gasoline Fuel,A/T,Gray,Red,At least 1 accident or damage reported,Yes,2017,86101,72777
+Porsche,Taycan Turbo,,Dual AC Electric Motors,Single-Speed Fixed Gear,BLACK,BEIGE,None reported,,2020,21028,96900
+Subaru,Ascent Touring 7-Passenger,Gasoline,2.4L H4 16V GDI DOHC Turbo,Automatic CVT,Ice Silver Metallic,Black,None reported,Yes,2021,39948,36791
+Nissan,Juke SL,Gasoline,188.0HP 1.6L 4 Cylinder Engine Gasoline Fuel,A/T,Black,Black,None reported,Yes,2012,115359,9950
+Hyundai,Kona EV SEL,,201.0HP Electric Motor Electric Fuel System,1-Speed A/T,Black,Black,None reported,Yes,2019,33100,18200
+Jeep,Grand Cherokee L Limited,Gasoline,3.6L V6 24V MPFI DOHC,8-Speed Automatic,Velvet Red Pearlcoat,Global Black,None reported,,2022,18333,41599
+Tesla,Model Y Long Range,,425.0HP Electric Motor Electric Fuel System,A/T,White,White,None reported,Yes,2022,21404,49500
+Acura,TSX 2.4,Gasoline,201.0HP 2.4L 4 Cylinder Engine Gasoline Fuel,6-Speed M/T,Silver,Black,At least 1 accident or damage reported,Yes,2010,116000,9000
+Audi,RS 7 4.0T Prestige,Gasoline,560.0HP 4.0L 8 Cylinder Engine Gasoline Fuel,8-Speed A/T,White,Brown,None reported,Yes,2016,64800,50000
+Audi,Q5 S line Premium Plus,Hybrid,2.0 Liter TFSI,Automatic,Silver,Black,None reported,,2022,13133,42998
+Mercedes-Benz,E-Class E 350,Gasoline,302.0HP 3.5L V6 Cylinder Engine Gasoline Fuel,7-Speed A/T,Black,Beige,None reported,Yes,2012,82046,13999
+Mercedes-Benz,E-Class E 350 4MATIC,Gasoline,268.0HP 3.5L V6 Cylinder Engine Gasoline Fuel,7-Speed A/T,Black,Black,None reported,Yes,2010,27000,22500
+Subaru,Forester 2.5i Limited,Gasoline,170.0HP 2.5L 4 Cylinder Engine Gasoline Fuel,CVT Transmission,Silver,Gray,None reported,Yes,2015,90000,16000
+Ford,F-250 XLT,E85 Flex Fuel,385.0HP 6.2L 8 Cylinder Engine Flex Fuel Capability,6-Speed A/T,White,Gray,None reported,Yes,2019,32268,46500
+Chevrolet,Colorado Z71,Gasoline,3.6L V6 24V GDI DOHC,Automatic,Red,Jet Black,None reported,Yes,2020,20909,35387
+BMW,i3 Base,,170.0HP 0.65L Electric Motor Electric Fuel System,1-Speed A/T,White,Beige,None reported,Yes,2015,26000,14999
+Lincoln,Navigator Reserve,Gasoline,440.0HP 3.5L V6 Cylinder Engine Gasoline Fuel,10-Speed A/T,White,Beige,None reported,Yes,2022,13750,79999
+Audi,S3 2.0T Premium Plus,Gasoline,292.0HP 2.0L 4 Cylinder Engine Gasoline Fuel,6-Speed A/T,Blue,Black,None reported,Yes,2015,78124,21500
+Genesis,G90 3.3T Premium,Gasoline,365.0HP 3.3L V6 Cylinder Engine Gasoline Fuel,8-Speed A/T,Silver,Blue,None reported,Yes,2021,9950,53950
+GMC,Sierra 2500 AT4,Diesel,445.0HP 6.6L 8 Cylinder Engine Diesel Fuel,6-Speed A/T,Black,Beige,None reported,Yes,2020,52673,69500
+Lexus,IS-F Base,Gasoline,416.0HP 5.0L 8 Cylinder Engine Gasoline Fuel,8-Speed A/T,White,Red,At least 1 accident or damage reported,Yes,2010,77400,34500
+Maserati,Quattroporte S,Gasoline,424.0HP 3.0L V6 Cylinder Engine Gasoline Fuel,8-Speed A/T,Black,Black,None reported,Yes,2019,23230,44999
+Cadillac,Escalade Sport,Diesel,3.0L I6 24V DDI DOHC Turbo Diesel,10-Speed Automatic with Overdrive,Black Raven,Jet Black,None reported,,2023,8532,109900
+Porsche,Boxster Base,Gasoline,201.0HP 2.5L Flat 6 Cylinder Engine Gasoline Fuel,5-Speed M/T,Blue,Beige,None reported,Yes,1998,75539,11995
+Lexus,GX 460 Premium,Gasoline,301.0HP 4.6L 8 Cylinder Engine Gasoline Fuel,A/T,Silver,Gray,At least 1 accident or damage reported,Yes,2022,35700,51900
+BMW,330 330i xDrive,Gasoline,Intercooled Turbo Premium Unleaded I-4 2.0 L/122,Automatic,Alpine White,Canberra Beige,None reported,,2019,19473,31698
+Mercedes-Benz,Sprinter 2500,Diesel,188.0HP 3.0L V6 Cylinder Engine Diesel Fuel,5-Speed A/T,Silver,,At least 1 accident or damage reported,Yes,2016,399000,24500
+Ford,Mustang GT,Gasoline,300.0HP 4.6L 8 Cylinder Engine Gasoline Fuel,5-Speed A/T,Silver,Black,None reported,Yes,2006,16000,22000
+Ford,E350 Super Duty XLT,E85 Flex Fuel,255.0HP 5.4L 8 Cylinder Engine Flex Fuel Capability,A/T,White,Gray,None reported,Yes,2012,163000,19550
+Acura,TLX PMC Edition,Gasoline,290.0HP 3.5L V6 Cylinder Engine Gasoline Fuel,9-Speed A/T,Red,Black,None reported,Yes,2020,6900,43500
+Cadillac,XTS Premium,Gasoline,3.6L V6 24V GDI DOHC,6-Speed Automatic,White Diamond Tri-Coat,Shale,At least 1 accident or damage reported,Yes,2013,56860,21995
+BMW,M3 Base,Gasoline,425.0HP 3.0L Straight 6 Cylinder Engine Gasoline Fuel,6-Speed M/T,Gray,Black,None reported,Yes,2015,59000,53500
+Ford,Mustang Mach-E GT,,480.0HP Electric Motor Electric Fuel System,1-Speed A/T,Blue,Black,None reported,Yes,2022,8000,60999
+Volkswagen,Tiguan 2.0T SE,Gasoline,184.0HP 2.0L 4 Cylinder Engine Gasoline Fuel,A/T,Blue,White,None reported,Yes,2022,11000,27900
+Ford,Bronco Outer Banks,Gasoline,275.0HP 2.3L 4 Cylinder Engine Gasoline Fuel,10-Speed A/T,Gray,Blue,,,2023,1800,54900
+RAM,2500 Longhorn,Diesel,370.0HP 6.7L Straight 6 Cylinder Engine Diesel Fuel,6-Speed A/T,Black,Black,None reported,Yes,2015,72200,52500
+Porsche,911 GT2 RS,Gasoline,3.8L H6 24V GDI DOHC Twin Turbo,7-Speed Automatic with Auto-Shift,Black,Black,None reported,Yes,2018,4529,417500
+Kia,Sorento EX V6,Gasoline,3.3L V6 24V GDI DOHC,8-Speed Automatic,Titanium Silver,Satin Black,None reported,,2019,66075,23754
+Chevrolet,Corvette ZR-1,Gasoline,638.0HP 6.2L 8 Cylinder Engine Gasoline Fuel,6-Speed M/T,Gray,Black,None reported,Yes,2009,18000,78000
+Volkswagen,Passat 2.0T SE,Gasoline,174.0HP 2.0L 4 Cylinder Engine Gasoline Fuel,6-Speed A/T,Black,Brown,None reported,Yes,2020,49400,20900
+Chevrolet,Tahoe LT,Gasoline,355.0HP 5.3L 8 Cylinder Engine Gasoline Fuel,6-Speed A/T,Black,Black,None reported,Yes,2018,55000,37900
+Ford,Mustang Mach-E California Route 1,,290.0HP Electric Motor Electric Fuel System,1-Speed A/T,White,Black,None reported,Yes,2021,24000,38000
+Lexus,NX 200t Base,Gasoline,235.0HP 2.0L 4 Cylinder Engine Gasoline Fuel,6-Speed A/T,White,Black,None reported,Yes,2015,54000,27000
+GMC,Sierra 2500 Denali,Gasoline,401.0HP 6.6L 8 Cylinder Engine Gasoline Fuel,10-Speed A/T,White,Black,None reported,Yes,2024,2043,81500
+Audi,A7 3.0T Premium,Hybrid,335.0HP 3.0L V6 Cylinder Engine Gasoline/Mild Electric Hybrid,Transmission w/Dual Shift Mode,Black,Black,At least 1 accident or damage reported,Yes,2019,45900,41500
+BMW,X6 M Base,Gasoline,567.0HP 4.4L 8 Cylinder Engine Gasoline Fuel,Transmission w/Dual Shift Mode,Gray,Brown,None reported,Yes,2018,48291,67250
+INFINITI,Q50 Hybrid Premium,Hybrid,354.0HP 3.5L V6 Cylinder Engine Gas/Electric Hybrid,7-Speed A/T,Gray,Black,At least 1 accident or damage reported,Yes,2015,88977,19977
+Chevrolet,Silverado 1500 ZR2,Gasoline,6.2L V8 16V GDI OHV,Automatic,Glacier Blue Metallic,Jet Black,None reported,,2022,7455,68990
+Mercedes-Benz,SL-Class SL500 Roadster,Gasoline,302.0HP 5.0L 8 Cylinder Engine Gasoline Fuel,5-Speed A/T,White,Beige,None reported,Yes,2003,80081,12500
+Mercedes-Benz,AMG E 63 S 4MATIC,Gasoline,603.0HP 4.0L 8 Cylinder Engine Gasoline Fuel,9-Speed A/T,White,Brown,None reported,Yes,2019,17000,95000
+Cadillac,Escalade Luxury,Gasoline,420.0HP 6.2L 8 Cylinder Engine Gasoline Fuel,8-Speed A/T,Black,Black,None reported,Yes,2015,99897,26950
+Chevrolet,SSR Base,Gasoline,300.0HP 5.3L 8 Cylinder Engine Gasoline Fuel,A/T,Red,Black,None reported,Yes,2003,87500,16999
+Audi,TT 2.0T Premium,Gasoline,211.0HP 2.0L 4 Cylinder Engine Gasoline Fuel,Transmission w/Dual Shift Mode,Silver,Black,None reported,Yes,2012,64549,17000
+Hyundai,Sonata Sport,Gasoline,2.4L I4 16V GDI DOHC,6-Speed Automatic,Phantom Black,Graphite,None reported,,2017,84129,14599
+Dodge,Ram 2500 Laramie Quad Cab,Gasoline,330.0HP 5.7L 8 Cylinder Engine Gasoline Fuel,4-Speed A/T,Red,Gray,None reported,Yes,2006,218000,12990
+Audi,Q5 2.0T Premium Plus,E85 Flex Fuel,2.0L I4 16V GDI DOHC Turbo Flexible Fuel,8-Speed Automatic,Mythos Black Metallic,Black,None reported,Yes,2017,81880,21375
+Ford,Expedition XLT,Gasoline,300.0HP 5.4L 8 Cylinder Engine Gasoline Fuel,6-Speed A/T,White,Beige,None reported,Yes,2007,123921,6900
+BMW,328 i,Gasoline,230.0HP 3.0L Straight 6 Cylinder Engine Gasoline Fuel,A/T,White,Beige,None reported,Yes,2013,124000,11900
+Bentley,Continental GTC Base,Gasoline,552.0HP 6.0L 12 Cylinder Engine Gasoline Fuel,6-Speed A/T,White,White,None reported,Yes,2008,7960,81500
+Audi,A6 55 Premium Plus,Gasoline,"3L V-6 gasoline direct injection, DOHC, variable valve control,","Automatic, 7-Spd S tronic Dual-Clutch",Chronos Gray Metallic,Black,None reported,,2023,6581,59900
+MINI,Countryman Cooper S ALL4,Gasoline,189.0HP 2.0L 4 Cylinder Engine Gasoline Fuel,8-Speed A/T,Blue,Black,None reported,Yes,2018,12370,28900
+Acura,RL Technology,Gasoline,300.0HP 3.7L V6 Cylinder Engine Gasoline Fuel,Transmission w/Dual Shift Mode,Blue,Beige,None reported,Yes,2010,97700,10995
+Jeep,Liberty Sport,Gasoline,210.0HP 3.7L V6 Cylinder Engine Gasoline Fuel,A/T,Black,Gray,At least 1 accident or damage reported,Yes,2008,141485,6500
+Chevrolet,Corvette Stingray w/2LT,Gasoline,490.0HP 6.2L 8 Cylinder Engine Gasoline Fuel,Transmission w/Dual Shift Mode,White,Brown,None reported,Yes,2021,24670,72500
+Chevrolet,Camaro 1SS,Gasoline,455.0HP 6.2L 8 Cylinder Engine Gasoline Fuel,6-Speed M/T,Gray,Black,None reported,Yes,2021,12600,47000
+Ford,Mustang V6,Gasoline,300.0HP 3.7L V6 Cylinder Engine Gasoline Fuel,6-Speed A/T,Black,Black,None reported,Yes,2016,87248,19999
+Hyundai,Santa Fe SEL,Gasoline,2.5L I4 16V PDI DOHC,8-Speed Automatic,Shimmering Silver,Black,None reported,,2021,2905,27599
+Porsche,911 Carrera 4 Cabriolet,Gasoline,315.0HP 3.6L Flat 6 Cylinder Engine Gasoline Fuel,Transmission w/Dual Shift Mode,Black,Black,At least 1 accident or damage reported,Yes,2003,87600,32000
+Tesla,Model S Long Range Plus,,557.0HP Electric Motor Electric Fuel System,A/T,Gray,Black,None reported,Yes,2021,10550,67800
+Ford,Taurus SHO,Gasoline,365.0HP 3.5L V6 Cylinder Engine Gasoline Fuel,A/T,Black,Black,None reported,Yes,2011,160000,4700
+Mercedes-Benz,C-Class C 300 4MATIC,Gasoline,255.0HP 2.0L 4 Cylinder Engine Gasoline Fuel,Transmission w/Dual Shift Mode,Black,Black,None reported,Yes,2021,19162,38500
+Ford,Transit-350 XLT,Gasoline,310.0HP 3.5L V6 Cylinder Engine Gasoline Fuel,10-Speed A/T,Black,Black,None reported,Yes,2023,20000,78499
+Subaru,Outback Limited,Gasoline,182.0HP 2.5L 4 Cylinder Engine Gasoline Fuel,CVT Transmission,Silver,Gray,None reported,Yes,2020,44600,28300
+Mercedes-Benz,GLS 450 Base 4MATIC,Gasoline,362.0HP 3.0L V6 Cylinder Engine Gasoline Fuel,9-Speed A/T,White,Beige,None reported,Yes,2019,34068,46900
+Chevrolet,Corvette Stingray w/2LT,Gasoline,490.0HP 6.2L 8 Cylinder Engine Gasoline Fuel,8-Speed A/T,White,Red,None reported,Yes,2023,5200,88900
+Nissan,Versa 1.8 S,Gasoline,122.0HP 1.8L 4 Cylinder Engine Gasoline Fuel,A/T,Blue,Gray,None reported,Yes,2011,109902,4500
+Lexus,IS 350 F Sport,Gasoline,311.0HP 3.5L V6 Cylinder Engine Gasoline Fuel,8-Speed A/T,Black,Red,None reported,Yes,2021,26800,44000
+Porsche,Panamera S,Gasoline,400.0HP 4.8L 8 Cylinder Engine Gasoline Fuel,7-Speed A/T,White,Black,,,2012,49000,41500
+Buick,Enclave Leather,Gasoline,288.0HP 3.6L V6 Cylinder Engine Gasoline Fuel,6-Speed A/T,Blue,Black,At least 1 accident or damage reported,Yes,2015,68653,18950
+Lincoln,MKX Black Label,Gasoline,335.0HP 2.7L V6 Cylinder Engine Gasoline Fuel,6-Speed A/T,Silver,Black,None reported,Yes,2017,69431,26500
+Audi,Q8 3.0T Prestige,Gasoline,3.0L V6 24V GDI DOHC Turbo,8-Speed Automatic,Orca Black Metallic,Black,None reported,,2019,38360,49936
+Maybach,Type 57 Base,Gasoline,543.0HP 5.5L 12 Cylinder Engine Gasoline Fuel,5-Speed A/T,Brown,,None reported,Yes,2004,34254,64250
+Porsche,Boxster Black Edition,Gasoline,265.0HP 2.7L Flat 6 Cylinder Engine Gasoline Fuel,Transmission w/Dual Shift Mode,Black,Black,At least 1 accident or damage reported,Yes,2016,24881,49999
+GMC,Sierra 1500 SLE,Gasoline,355.0HP 5.3L 8 Cylinder Engine Gasoline Fuel,6-Speed A/T,Silver,Black,At least 1 accident or damage reported,Yes,2015,102000,24500
+Porsche,911 Carrera C2S,Gasoline,355.0HP 3.8L Flat 6 Cylinder Engine Gasoline Fuel,6-Speed M/T,Silver,Black,None reported,Yes,2005,28500,63500
+BMW,M3 Base,Gasoline,425.0HP 3.0L Straight 6 Cylinder Engine Gasoline Fuel,6-Speed M/T,Blue,White,None reported,Yes,2016,55250,49999
+Ford,Bronco Outer Banks,Gasoline,275.0HP 2.3L 4 Cylinder Engine Gasoline Fuel,A/T,Blue,Gray,None reported,Yes,2023,16500,54000
+Mercedes-Benz,E-Class E 550,Gasoline,402.0HP 4.7L 8 Cylinder Engine Gasoline Fuel,Transmission w/Dual Shift Mode,Gray,Beige,None reported,Yes,2014,80581,26000
+Cadillac,Escalade ESV Base,Gasoline,403.0HP 6.2L 8 Cylinder Engine Gasoline Fuel,A/T,Black,Black,At least 1 accident or damage reported,Yes,2007,191900,9750
+Buick,Enclave Avenir,Gasoline,3.6L V6 24V GDI DOHC,9-Speed Automatic,Rich Garnet Metallic,Chestnut,At least 1 accident or damage reported,Yes,2021,31181,42442
+GMC,Yukon SLE,Gasoline,355.0HP 5.3L 8 Cylinder Engine Gasoline Fuel,A/T,Gray,Black,None reported,Yes,2017,96000,34000
+Audi,S7 2.9T Prestige,Hybrid,444.0HP 2.9L V6 Cylinder Engine Gasoline/Mild Electric Hybrid,8-Speed A/T,Gray,Black,None reported,Yes,2021,12000,77500
+Saturn,Sky Base,Gasoline,173.0HP 2.4L 4 Cylinder Engine Gasoline Fuel,A/T,Silver,Red,None reported,Yes,2008,15020,18500
+Mercedes-Benz,AMG C 63 S,Gasoline,503.0HP 4.0L 8 Cylinder Engine Gasoline Fuel,9-Speed A/T,Blue,Black,None reported,Yes,2021,13650,75000
+Cadillac,XT6 Premium Luxury AWD,Gasoline,310.0HP 3.6L V6 Cylinder Engine Gasoline Fuel,A/T,White,Black,None reported,Yes,2023,222,69000
+RAM,3500 Laramie,Diesel,6.7L I6 24V DDI OHV Turbo Diesel,6-Speed Automatic,Flame Red Clearcoat,Black,None reported,,2022,16648,70999
+Chrysler,200 C,E85 Flex Fuel,295.0HP 3.6L V6 Cylinder Engine Flex Fuel Capability,9-Speed A/T,Silver,Black,At least 1 accident or damage reported,Yes,2015,170000,5995
+Mitsubishi,Eclipse Spyder GS,Gasoline,140.0HP 2.4L 4 Cylinder Engine Gasoline Fuel,A/T,Red,,None reported,Yes,2001,90400,4495
+BMW,X5 xDrive40i,Gasoline,3.0 Liter Turbo,Automatic,White,Black,None reported,,2020,4880,57998
+Ford,Mustang EcoBoost,Gasoline,310.0HP 2.3L 4 Cylinder Engine Gasoline Fuel,10-Speed A/T,Yellow,Black,None reported,Yes,2021,17300,31000
+Porsche,911 GT3,Gasoline,475.0HP 3.8L Flat 6 Cylinder Engine Gasoline Fuel,7-Speed A/T,Brown,Gray,None reported,Yes,2015,13250,154900
+Mercedes-Benz,GL-Class GL 550 4MATIC,Gasoline,429.0HP 4.7L 8 Cylinder Engine Gasoline Fuel,7-Speed A/T,Blue,Black,None reported,Yes,2015,130000,24500
+Chrysler,300M Base,Gasoline,250.0HP 3.5L V6 Cylinder Engine Gasoline Fuel,A/T,Gray,Gray,None reported,Yes,2004,45000,6000
+RAM,ProMaster 3500 Tradesman,Gasoline,280.0HP 3.6L V6 Cylinder Engine Gasoline Fuel,6-Speed A/T,White,,None reported,Yes,2014,143390,13000
+Ford,F-250 Lariat,E85 Flex Fuel,385.0HP 6.2L 8 Cylinder Engine Flex Fuel Capability,A/T,Gray,Black,None reported,Yes,2017,132269,35900
+Bentley,Continental GT V8 First Edition,Gasoline,"4L V-8 gasoline direct injection, DOHC, variable valve control,",Automatic,Dark Sapphire,Linen,None reported,,2020,27404,199991
+Dodge,Charger SRT Hellcat,Gasoline,707.0HP 6.2L 8 Cylinder Engine Gasoline Fuel,8-Speed A/T,Gray,Black,At least 1 accident or damage reported,Yes,2020,54320,67000
+Nissan,GT-R Premium,Gasoline,485.0HP 3.8L V6 Cylinder Engine Gasoline Fuel,6-Speed A/T,Blue,Black,None reported,Yes,2010,46100,72999
+Ford,Edge Sport,Gasoline,305.0HP 3.7L V6 Cylinder Engine Gasoline Fuel,Transmission w/Dual Shift Mode,Black,Black,At least 1 accident or damage reported,Yes,2011,132000,10999
+Mercedes-Benz,EQS 450+ Base,,329.0HP Electric Motor Electric Fuel System,A/T,Blue,White,None reported,Yes,2022,16500,69500
+Audi,RS 5 4.2,Gasoline,450.0HP 4.2L 8 Cylinder Engine Gasoline Fuel,Transmission w/Dual Shift Mode,White,Black,At least 1 accident or damage reported,Yes,2014,49098,44900
+Tesla,Model S 85,,362.0HP Electric Motor Electric Fuel System,A/T,Blue,Black,None reported,Yes,2014,96800,28450
+Dodge,Ram 3500 Quad Cab DRW,,,A/T,Silver,Gray,At least 1 accident or damage reported,Yes,2000,188000,10000
+Ford,Mustang Base,Gasoline,210.0HP 4.0L V6 Cylinder Engine Gasoline Fuel,A/T,White,Black,At least 1 accident or damage reported,Yes,2008,119000,13500
+Ford,F-150 XLT,Gasoline,375.0HP 3.5L V6 Cylinder Engine Gasoline Fuel,10-Speed A/T,Gray,Black,None reported,Yes,2020,92000,29999
+Mercedes-Benz,S-Class S 550 4MATIC,Gasoline,449.0HP 4.7L 8 Cylinder Engine Gasoline Fuel,7-Speed A/T,Blue,White,None reported,Yes,2016,72784,34900
+Cadillac,Escalade ESV Platinum,Gasoline,420.0HP 6.2L 8 Cylinder Engine Gasoline Fuel,8-Speed A/T,White,Beige,None reported,Yes,2016,168600,29500
+Jaguar,XJ8 L,Gasoline,290.0HP 4.0L 8 Cylinder Engine Gasoline Fuel,A/T,Silver,Beige,None reported,Yes,2000,45000,12500
+Acura,RLX Advance Package,Gasoline,310.0HP 3.5L V6 Cylinder Engine Gasoline Fuel,6-Speed A/T,Black,Black,None reported,Yes,2016,102665,15450
+Lexus,RX 300 4WD,Gasoline,220.0HP 3.0L V6 Cylinder Engine Gasoline Fuel,A/T,Red,Beige,At least 1 accident or damage reported,Yes,1999,249083,3500
+Ford,Edge Titanium,Gasoline,245.0HP 2.0L 4 Cylinder Engine Gasoline Fuel,6-Speed A/T,Black,Beige,At least 1 accident or damage reported,Yes,2016,101387,16000
+Porsche,Cayenne E-Hybrid S,Plug-In Hybrid,416.0HP 3.0L V6 Cylinder Engine Plug-In Electric/Gas,Transmission w/Dual Shift Mode,White,Red,At least 1 accident or damage reported,Yes,2016,96000,23000
+BMW,M5 Base,Gasoline,4.4L V8 32V GDI DOHC Twin Turbo,8-Speed Automatic,Alpine White,Black,None reported,,2023,816,109900
+Toyota,4Runner Limited,Gasoline,270.0HP 4.0L V6 Cylinder Engine Gasoline Fuel,A/T,Silver,Brown,None reported,Yes,2018,95000,33000
+Toyota,Sienna XSE 25th Anniversary,Hybrid,245.0HP 2.5L 4 Cylinder Engine Gas/Electric Hybrid,A/T,White,Black,None reported,Yes,2023,500,59500
+Volkswagen,Jetta SportWagen SE,Gasoline,170.0HP 2.5L 5 Cylinder Engine Gasoline Fuel,A/T,Black,Beige,None reported,Yes,2012,107000,9499
+Mazda,CX-30 Select,Gasoline,2.5L I4 16V GDI DOHC,6-Speed Automatic,Soul Red Crystal Metallic,Black,None reported,Yes,2020,23162,25495
+Ford,Focus ST Base,Gasoline,252.0HP 2.0L 4 Cylinder Engine Gasoline Fuel,6-Speed M/T,Yellow,Gray,None reported,Yes,2013,20800,19795
+Mercedes-Benz,AMG C AMG C 63 S,Gasoline,4.0L V8 32V GDI DOHC Twin Turbo,7-Speed Automatic,Black,Black,At least 1 accident or damage reported,,2016,40515,47999
+Tesla,Model 3 Standard Range,,271.0HP Electric Motor Electric Fuel System,A/T,Black,Black,None reported,Yes,2020,23097,29900
+Mercedes-Benz,E-Class E 450 4MATIC,Hybrid,362.0HP 3.0L Straight 6 Cylinder Engine Gasoline/Mild Electric Hybrid,9-Speed A/T,Gray,Black,At least 1 accident or damage reported,Yes,2021,18000,62000
+Chrysler,300 Base,Gasoline,292.0HP 3.6L V6 Cylinder Engine Gasoline Fuel,8-Speed A/T,White,,At least 1 accident or damage reported,Yes,2014,85000,11250
+Toyota,4Runner SR5,Gasoline,236.0HP 4.0L V6 Cylinder Engine Gasoline Fuel,A/T,White,Gray,None reported,Yes,2006,135000,16900
+Cadillac,CTS-V Base,Gasoline,556.0HP 6.2L 8 Cylinder Engine Gasoline Fuel,6-Speed A/T,Red,Black,None reported,Yes,2012,45000,41500
+BMW,325 xi,Gasoline,215.0HP 3.0L Straight 6 Cylinder Engine Gasoline Fuel,6-Speed A/T,Silver,Black,None reported,Yes,2006,137825,4000
+BMW,M3 Base,Gasoline,414.0HP 4.0L 8 Cylinder Engine Gasoline Fuel,6-Speed M/T,White,Black,None reported,Yes,2011,129999,29999
+Kia,Telluride SX,Gasoline,291.0HP 3.8L V6 Cylinder Engine Gasoline Fuel,8-Speed A/T,Green,Beige,None reported,Yes,2020,38000,41999
+Bentley,Bentayga Azure First Edition,Gasoline,4.0L V8 32V GDI DOHC Twin Turbo,8-Speed Automatic,Onyx,Portland,None reported,Yes,2023,1335,272950
+Audi,A7 Premium,Gasoline,310.0HP 3.0L V6 Cylinder Engine Gasoline Fuel,8-Speed A/T,Black,Brown,None reported,Yes,2012,103272,15500
+Chevrolet,Tahoe LT,E85 Flex Fuel,320.0HP 5.3L 8 Cylinder Engine Flex Fuel Capability,A/T,Red,Black,At least 1 accident or damage reported,Yes,2011,92530,18500
+RAM,ProMaster 2500 High Roof,Gasoline,280.0HP 3.6L V6 Cylinder Engine Gasoline Fuel,6-Speed A/T,White,Black,At least 1 accident or damage reported,Yes,2019,88000,39900
+Rolls-Royce,Ghost Base,Gasoline,563.0HP 6.6L 12 Cylinder Engine Gasoline Fuel,A/T,Black,Black,None reported,Yes,2016,8755,166900
+Toyota,Tundra SR,Gasoline,381.0HP 5.7L 8 Cylinder Engine Gasoline Fuel,A/T,Black,Gray,None reported,Yes,2018,51000,38000
+BMW,650 i,Gasoline,400.0HP 4.4L 8 Cylinder Engine Gasoline Fuel,6-Speed M/T,White,Brown,None reported,Yes,2012,39960,38995
+Chevrolet,Corvette Base,Gasoline,340.0HP 5.7L 8 Cylinder Engine Gasoline Fuel,A/T,Black,Black,None reported,Yes,1998,152195,9900
+Cadillac,CTS Luxury,Gasoline,270.0HP 3.0L V6 Cylinder Engine Gasoline Fuel,6-Speed A/T,White,Beige,None reported,Yes,2012,113000,10000
+Audi,RS 4 4.2 quattro L,Gasoline,420.0HP 4.2L 8 Cylinder Engine Gasoline Fuel,6-Speed M/T,Red,Black,At least 1 accident or damage reported,Yes,2008,146500,30000
+Bentley,Continental GT W12,Gasoline,582.0HP 6.0L 12 Cylinder Engine Gasoline Fuel,8-Speed A/T,White,White,None reported,Yes,2017,14684,130000
+Ford,F-150 XLT,E85 Flex Fuel,385.0HP 5.0L 8 Cylinder Engine Flex Fuel Capability,A/T,Black,,At least 1 accident or damage reported,Yes,2016,71000,24350
+Jaguar,F-TYPE R,Gasoline,550.0HP 5.0L 8 Cylinder Engine Gasoline Fuel,8-Speed A/T,Black,Black,None reported,Yes,2016,11684,54900
+Mercedes-Benz,C-Class C 300 4MATIC Luxury,Gasoline,228.0HP 3.0L V6 Cylinder Engine Gasoline Fuel,A/T,Black,Beige,At least 1 accident or damage reported,Yes,2011,95500,15990
+Bentley,Continental GTC V8,Gasoline,500.0HP 4.0L 8 Cylinder Engine Gasoline Fuel,Transmission w/Dual Shift Mode,White,Black,None reported,Yes,2013,18950,77999
+Lexus,SC 300 Base,Gasoline,225.0HP 3.0L Straight 6 Cylinder Engine Gasoline Fuel,A/T,Purple,Beige,None reported,Yes,1998,165000,8700
+BMW,X5 xDrive35i,Gasoline,300.0HP 3.0L Straight 6 Cylinder Engine Gasoline Fuel,8-Speed A/T,Black,White,None reported,Yes,2014,143250,12999
+Mercedes-Benz,AMG C 43 Base 4MATIC,Gasoline,362.0HP 3.0L V6 Cylinder Engine Gasoline Fuel,Transmission w/Dual Shift Mode,Gray,Black,At least 1 accident or damage reported,Yes,2018,67100,34250
+GMC,Sierra 1500 Denali,Gasoline,5.3L V8 16V GDI OHV,Automatic,Onyx Black,Walnut,None reported,,2019,43433,51899
+BMW,X3 M AWD,Gasoline,473.0HP 3.0L Straight 6 Cylinder Engine Gasoline Fuel,8-Speed A/T,Black,Black,None reported,Yes,2021,31500,54500
+BMW,X6 xDrive50i,Gasoline,445.0HP 4.4L 8 Cylinder Engine Gasoline Fuel,8-Speed A/T,Red,Brown,At least 1 accident or damage reported,Yes,2017,78500,42000
+Mercedes-Benz,AMG G 63 Base,Gasoline,563.0HP 5.5L 8 Cylinder Engine Gasoline Fuel,7-Speed A/T,White,Red,None reported,Yes,2017,39800,99000
+Buick,Enclave Premium,Gasoline,288.0HP 3.6L V6 Cylinder Engine Gasoline Fuel,6-Speed A/T,Black,Black,None reported,Yes,2014,86281,18900
+Toyota,Tacoma TRD Sport,Gasoline,3.5 Liter,6 Speed Mt,Black,Black/Gun Metal,None reported,,2020,41199,41598
+Mercedes-Benz,EQS 450 4MATIC,,355.0HP Electric Motor Electric Fuel System,1-Speed A/T,Gray,Beige,None reported,Yes,2023,7388,105500
+Alfa,Romeo Giulia Ti,Gasoline,280.0HP 2.0L 4 Cylinder Engine Gasoline Fuel,Transmission w/Dual Shift Mode,Blue,Black,,,2017,56910,23000
+BMW,540 i xDrive,Gasoline,2.0 Liter Turbo,Automatic,Imperial Blue Metallic,Canberra Beige/Black,None reported,,2020,27158,39998
+Honda,Accord EX-L,Gasoline,190.0HP 2.4L 4 Cylinder Engine Gasoline Fuel,5-Speed A/T,Silver,Black,None reported,Yes,2009,167300,6250
+INFINITI,G35 Sport,Gasoline,306.0HP 3.5L V6 Cylinder Engine Gasoline Fuel,6-Speed M/T,Gray,Black,None reported,Yes,2007,37100,16900
+Honda,S2000 CR,Gasoline,237.0HP 2.2L 4 Cylinder Engine Gasoline Fuel,M/T,Yellow,Black,None reported,Yes,2008,44300,62000
+Maserati,Quattroporte S,Gasoline,425.0HP 4.7L 8 Cylinder Engine Gasoline Fuel,6-Speed A/T,White,Black,None reported,Yes,2012,50000,26497
+Kia,Telluride EX,Gasoline,3.8L V6 24V GDI DOHC,8-Speed Automatic,Dark Moss,Gray,None reported,,2022,14676,46787
+GMC,Yukon XL Denali,Gasoline,420.0HP 6.2L 8 Cylinder Engine Gasoline Fuel,8-Speed A/T,Gray,Beige,At least 1 accident or damage reported,Yes,2017,124000,32000
+INFINITI,Q40 Base,Gasoline,328.0HP 3.7L V6 Cylinder Engine Gasoline Fuel,Transmission w/Dual Shift Mode,Silver,Black,None reported,Yes,2015,143250,11500
+BMW,340 i,Gasoline,320.0HP 3.0L Straight 6 Cylinder Engine Gasoline Fuel,6-Speed M/T,Black,Red,None reported,Yes,2016,28000,36995
+Porsche,Cayenne GTS,Gasoline,420.0HP 4.8L 8 Cylinder Engine Gasoline Fuel,Transmission w/Dual Shift Mode,Green,Black,At least 1 accident or damage reported,Yes,2013,98413,34900
+Ferrari,812 Superfast Base,Gasoline,788.0HP 6.5L 12 Cylinder Engine Gasoline Fuel,Transmission w/Dual Shift Mode,Red,Black,None reported,Yes,2020,1575,469900
+Chevrolet,Camaro Z28,Gasoline,310.0HP 5.7L 8 Cylinder Engine Gasoline Fuel,M/T,Silver,Black,At least 1 accident or damage reported,Yes,2002,35515,21000
+Hyundai,Veloster Value Edition,Gasoline,1.6L I4 16V GDI DOHC,6-Speed Automatic with Auto-Shift,Ironman Silver,Black,None reported,,2017,55359,15599
+Toyota,Tundra 1794,Gasoline,381.0HP 5.7L 8 Cylinder Engine Gasoline Fuel,A/T,Black,Brown,None reported,Yes,2020,67400,47500
+Hyundai,Veloster Base,Gasoline,132.0HP 1.6L 4 Cylinder Engine Gasoline Fuel,Transmission w/Dual Shift Mode,Silver,Black,At least 1 accident or damage reported,Yes,2013,56837,10500
+Volkswagen,Atlas 3.6L SE w/Technology,Gasoline,276.0HP 3.6L V6 Cylinder Engine Gasoline Fuel,Transmission w/Dual Shift Mode,Silver,Black,None reported,Yes,2018,48210,24999
+Ford,F-350 Platinum,Diesel,450.0HP 6.7L 8 Cylinder Engine Diesel Fuel,6-Speed A/T,Black,Black,None reported,Yes,2019,112000,61995
+Porsche,911 Carrera,Gasoline,379.0HP 3.0L Flat 6 Cylinder Engine Gasoline Fuel,A/T,Green,Black,None reported,Yes,2020,16741,112500
+Ford,Explorer XLT,E85 Flex Fuel,290.0HP 3.5L V6 Cylinder Engine Flex Fuel Capability,A/T,White,Beige,None reported,Yes,2017,169000,13000
+Volkswagen,Atlas 3.6L SEL Premium R-Line,Gasoline,276.0HP 3.6L V6 Cylinder Engine Gasoline Fuel,8-Speed A/T,Gray,Black,None reported,Yes,2022,14000,46900
+Porsche,Cayman Base,Gasoline,275.0HP 2.7L Flat 6 Cylinder Engine Gasoline Fuel,7-Speed A/T,Red,Black,None reported,Yes,2016,10431,50999
+Aston,Martin Vantage GT Base,Gasoline,430.0HP 4.7L 8 Cylinder Engine Gasoline Fuel,6-Speed M/T,Black,Black,None reported,Yes,2015,21100,80000
+Honda,CR-V EX-L,Gasoline,2.4L I4 16V GDI DOHC,Automatic CVT,Mountain Air Metallic,Black,At least 1 accident or damage reported,,2016,73549,20848
+Volkswagen,Beetle 2.0T Final Edition SE,Gasoline,174.0HP 2.0L 4 Cylinder Engine Gasoline Fuel,Transmission w/Dual Shift Mode,Gray,Black,None reported,Yes,2019,32000,32750
+Audi,A4 2.0T Tech Premium,Gasoline,252.0HP 2.0L 4 Cylinder Engine Gasoline Fuel,7-Speed A/T,Gray,Black,None reported,Yes,2018,27532,27900
+Ford,E350 Super Duty Base,Gasoline,305.0HP 6.8L 10 Cylinder Engine Gasoline Fuel,A/T,White,Gray,At least 1 accident or damage reported,Yes,2006,158000,8500
+Kia,Sorento SX,Gasoline,276.0HP 3.5L V6 Cylinder Engine Gasoline Fuel,A/T,Black,Black,None reported,Yes,2011,171000,5999
+BMW,X5 M Base,Gasoline,555.0HP 4.4L 8 Cylinder Engine Gasoline Fuel,Transmission w/Dual Shift Mode,White,Orange,At least 1 accident or damage reported,Yes,2012,118000,17000
+Toyota,Avalon Limited,Gasoline,3.5L V6 24V PDI DOHC,8-Speed Automatic,Blueprint,Graphite,None reported,,2022,16156,39390
+BMW,X4 M Competition,Gasoline,503.0HP 3.0L Straight 6 Cylinder Engine Gasoline Fuel,A/T,Black,Orange,None reported,Yes,2020,18362,60000
+RAM,1500 Big Horn,Hybrid,395.0HP 5.7L 8 Cylinder Engine Gasoline/Mild Electric Hybrid,A/T,Silver,Black,None reported,Yes,2021,24000,42000
+Audi,S6 4.0T,Gasoline,420.0HP 4.0L 8 Cylinder Engine Gasoline Fuel,7-Speed A/T,Blue,Gray,None reported,Yes,2015,74000,29950
+Chrysler,Town & Country Touring,E85 Flex Fuel,283.0HP 3.6L V6 Cylinder Engine Flex Fuel Capability,6-Speed A/T,Black,,None reported,Yes,2012,74582,8500
+Kia,Sorento LX,Gasoline,2.4L I4 16V GDI DOHC,6-Speed Automatic,Snow White Pearl,Beige,None reported,,2014,46628,15363
+BMW,750 i,Gasoline,445.0HP 4.4L 8 Cylinder Engine Gasoline Fuel,8-Speed A/T,Blue,Black,At least 1 accident or damage reported,Yes,2015,70700,23000
+Audi,A6 3.0T Prestige,Gasoline,310.0HP 3.0L V6 Cylinder Engine Gasoline Fuel,Transmission w/Dual Shift Mode,Black,Brown,None reported,Yes,2015,108000,19998
+Subaru,Impreza 2.0i Premium,Gasoline,148.0HP 2.0L 4 Cylinder Engine Gasoline Fuel,CVT Transmission,Black,Beige,None reported,Yes,2013,112000,9999
+Audi,SQ5 3.0T Premium Plus,Gasoline,3.0L V6 24V GDI DOHC Turbo,Automatic,Ibis White,Black,None reported,,2022,8497,52900
+INFINITI,QX80 SENSORY,Gasoline,400.0HP 5.6L 8 Cylinder Engine Gasoline Fuel,7-Speed A/T,Black,Brown,,,2023,8600,78990
+Lincoln,Town Car Signature,Gasoline,220.0HP 4.6L 8 Cylinder Engine Gasoline Fuel,A/T,Black,Gray,At least 1 accident or damage reported,Yes,2002,118600,5230
+Mercedes-Benz,AMG G 63 Base,Gasoline,4.0L V8 32V GDI DOHC Twin Turbo,9-Speed Automatic,China Blue,Black,None reported,Yes,2021,7856,425000
+Audi,A8 L 55,Hybrid,335.0HP 3.0L V6 Cylinder Engine Gasoline/Mild Electric Hybrid,A/T,Silver,Brown,None reported,Yes,2019,93400,42500
+GMC,Yukon SLT,E85 Flex Fuel,320.0HP 5.3L 8 Cylinder Engine Flex Fuel Capability,6-Speed A/T,White,Beige,At least 1 accident or damage reported,Yes,2010,194500,9500
+Chevrolet,Silverado 1500 LS,Gasoline,270.0HP 4.8L 8 Cylinder Engine Gasoline Fuel,A/T,Green,Beige,None reported,Yes,2003,110000,8900
+Toyota,4Runner Venture,Gasoline,270.0HP 4.0L V6 Cylinder Engine Gasoline Fuel,A/T,White,Black,None reported,Yes,2021,27000,48500
+Audi,A3 2.0T Premium,Gasoline,200.0HP 2.0L 4 Cylinder Engine Gasoline Fuel,6-Speed A/T,White,Black,None reported,Yes,2012,111564,11200
+Dodge,Challenger R/T,,,Transmission w/Dual Shift Mode,Purple,Black,None reported,Yes,2010,100100,17000
+BMW,X6 xDrive40i,Gasoline,335.0HP 3.0L Straight 6 Cylinder Engine Gasoline Fuel,8-Speed A/T,White,Brown,None reported,Yes,2020,34000,59335
+Tesla,Model Y Performance,,455.0HP Electric Motor Electric Fuel System,1-Speed A/T,White,Black,None reported,Yes,2021,11200,47500
+Volvo,XC90 3.2,Gasoline,235.0HP 3.2L Straight 6 Cylinder Engine Gasoline Fuel,A/T,Black,Beige,None reported,Yes,2008,196000,6499
+Tesla,Model X 75D,,518.0HP Electric Motor Electric Fuel System,A/T,Black,Orange,At least 1 accident or damage reported,Yes,2017,94100,49900
+Mercedes-Benz,C-Class C 250 Luxury,Gasoline,201.0HP 1.8L 4 Cylinder Engine Gasoline Fuel,7-Speed A/T,White,White,None reported,Yes,2012,122000,15000
+Cadillac,XT6 Sport AWD,Gasoline,3.6L V6 24V GDI DOHC,9-Speed Automatic,Garnet Red Metallic,Jet Black,At least 1 accident or damage reported,,2020,24114,49427
+Toyota,Matrix XR,Gasoline,130.0HP 1.8L 4 Cylinder Engine Gasoline Fuel,4-Speed A/T,Silver,Black,At least 1 accident or damage reported,Yes,2004,173452,4000
+BMW,X3 xDrive30i,Gasoline,248.0HP 2.0L 4 Cylinder Engine Gasoline Fuel,A/T,Gray,Brown,At least 1 accident or damage reported,Yes,2020,43000,40000
+Porsche,911 Carrera S,Gasoline,420.0HP 3.0L Flat 6 Cylinder Engine Gasoline Fuel,7-Speed M/T,Red,Black,None reported,Yes,2017,20561,105000
+Tesla,Model S Plaid,,1020.0HP Electric Motor Electric Fuel System,A/T,Red,Black,None reported,Yes,2021,20100,69995
+BMW,X3 M40i,Gasoline,382.0HP 3.0L Straight 6 Cylinder Engine Gasoline Fuel,Transmission w/Dual Shift Mode,Blue,Beige,None reported,Yes,2021,36905,50000
+Land,Rover Range Rover SV Autobiography Dynamic SWB,Gasoline,557.0HP 5.0L 8 Cylinder Engine Gasoline Fuel,8-Speed A/T,White,White,None reported,Yes,2020,16754,112000
+Cadillac,CT5-V Blackwing,Gasoline,6.2L V8 16V GDI OHV Supercharged,10-Speed Automatic,Rift Metallic,Gray,None reported,,2023,2415,104900
+Toyota,Camry LE,Gasoline,133.0HP 2.2L 4 Cylinder Engine Gasoline Fuel,A/T,Gold,Beige,At least 1 accident or damage reported,Yes,1999,86111,3500
+Jeep,Wrangler Unlimited Sport,Gasoline,285.0HP 3.6L V6 Cylinder Engine Gasoline Fuel,5-Speed A/T,Gray,Black,None reported,Yes,2017,84786,23500
+Audi,S4 3.0T Premium Plus,Gasoline,333.0HP 3.0L V6 Cylinder Engine Gasoline Fuel,7-Speed A/T,Gray,Black,None reported,Yes,2014,102370,21373
+Ford,Excursion Limited,Gasoline,310.0HP 6.8L 10 Cylinder Engine Gasoline Fuel,A/T,White,,None reported,Yes,2001,239000,8000
+Audi,A6 45 Premium Plus,Hybrid,248.0HP 2.0L 4 Cylinder Engine Gasoline/Mild Electric Hybrid,A/T,Black,Black,None reported,Yes,2021,33000,40000
+Mercedes-Benz,A-Class A 220 4MATIC,Gasoline,2.0L I4 16V GDI DOHC Turbo,7-Speed Automatic with Auto-Shift,Midnight Black,Black,None reported,,2020,30930,28900
+Cadillac,LYRIQ Luxury,,500.0HP Electric Motor Electric Fuel System,A/T,Gray,Silver,None reported,Yes,2023,1090,68750
+Mercedes-Benz,SL-Class SL 63 AMG,Gasoline,518.0HP 6.3L 8 Cylinder Engine Gasoline Fuel,7-Speed A/T,White,Black,At least 1 accident or damage reported,Yes,2011,47400,41000
+BMW,X1 sDrive28i,Gasoline,240.0HP 2.0L 4 Cylinder Engine Gasoline Fuel,A/T,Brown,Beige,None reported,Yes,2014,50100,10795
+Cadillac,CTS 2.0L Turbo Luxury,Gasoline,2.0L I4 16V GDI DOHC Turbo,8-Speed Automatic,Red Obsession,Very Light Cashmere,None reported,,2019,20296,30599
+Mercedes-Benz,AMG G 63 Base,Gasoline,563.0HP 5.5L 8 Cylinder Engine Gasoline Fuel,Transmission w/Dual Shift Mode,Gray,Black,None reported,Yes,2018,41000,108900
+BMW,750 i,Gasoline,445.0HP 4.4L 8 Cylinder Engine Gasoline Fuel,8-Speed A/T,White,White,None reported,Yes,2018,81500,41250
+Jeep,Wrangler Unlimited Sahara,Gasoline,285.0HP 3.6L V6 Cylinder Engine Gasoline Fuel,A/T,White,Beige,None reported,Yes,2019,23442,44500
+Mercedes-Benz,AMG C AMG C 63,Gasoline,469.0HP 4.0L 8 Cylinder Engine Gasoline Fuel,Transmission w/Dual Shift Mode,Black,Black,None reported,Yes,2016,62000,40000
+Mercedes-Benz,AMG GLC 63 Base 4MATIC,Gasoline,469.0HP 4.0L 8 Cylinder Engine Gasoline Fuel,9-Speed A/T,White,Black,None reported,Yes,2018,71962,46900
+Toyota,Land Cruiser Base,Gasoline,212.0HP 4.5L Straight 6 Cylinder Engine Gasoline Fuel,4-Speed A/T,White,Beige,None reported,Yes,1997,213000,26500
+BMW,335 i,Gasoline,300.0HP 3.0L Straight 6 Cylinder Engine Gasoline Fuel,Transmission w/Dual Shift Mode,Red,Beige,None reported,Yes,2011,73000,16000
+Tesla,Model Y Long Range,,Electric,1-Speed Automatic,Deep Blue Metallic,Black,None reported,,2021,49252,37999
+Mercedes-Benz,M-Class ML 350 4MATIC,E85 Flex Fuel,302.0HP 3.5L V6 Cylinder Engine Flex Fuel Capability,7-Speed A/T,Gray,Black,None reported,Yes,2014,75073,21500
+Hyundai,Equus Signature,Gasoline,378.0HP 4.6L 8 Cylinder Engine Gasoline Fuel,6-Speed A/T,Gray,Brown,None reported,Yes,2011,143898,9950
+Porsche,911 Turbo,Gasoline,540.0HP 3.8L Flat 6 Cylinder Engine Gasoline Fuel,A/T,Gray,Black,None reported,Yes,2018,12088,169000
+Jaguar,F-TYPE R,Gasoline,550.0HP 5.0L 8 Cylinder Engine Gasoline Fuel,8-Speed A/T,Blue,Red,None reported,Yes,2015,26000,52500
+Saturn,Sky Red Line,Gasoline,260.0HP 2.0L 4 Cylinder Engine Gasoline Fuel,A/T,Blue,Black,None reported,Yes,2008,37000,14995
+Audi,Q5 S line Premium Plus,Hybrid,2.0 Liter TFSI,Automatic,Chronos Gray,Gray,None reported,,2023,5682,48698
+Audi,S4 3.0T Premium Plus,Gasoline,349.0HP 3.0L V6 Cylinder Engine Gasoline Fuel,Transmission w/Dual Shift Mode,Black,Black,None reported,Yes,2022,10900,53900
+Lamborghini,Aventador LP700-4,Gasoline,6.5L V12 48V MPFI DOHC,7-Speed Automatic with Auto-Shift,Bianco Isis,Giallo Taurus / Nero Ade,None reported,,2016,3254,399900
+Ford,Mustang EcoBoost Premium,,,A/T,Blue,Gray,At least 1 accident or damage reported,Yes,2018,34000,25000
+BMW,335 i,Gasoline,300.0HP 3.0L Straight 6 Cylinder Engine Gasoline Fuel,A/T,Purple,Black,None reported,Yes,2009,123000,15000
+Audi,S6 4.0T Prestige,Gasoline,420.0HP 4.0L 8 Cylinder Engine Gasoline Fuel,7-Speed A/T,Black,Black,,,2013,53900,27450
+Toyota,Highlander Limited,Gasoline,270.0HP 3.5L V6 Cylinder Engine Gasoline Fuel,A/T,Gray,Gray,At least 1 accident or damage reported,Yes,2008,165520,9000
+Tesla,Model X Base,,670.0HP Electric Motor Electric Fuel System,A/T,Black,Black,None reported,Yes,2023,8200,93999
+Jeep,Compass Limited,Gasoline,2.4L I4 16V MPFI SOHC,9-Speed Automatic,Red,Black,None reported,,2022,20472,28298
+Ford,Mustang EcoBoost Premium,Gasoline,310.0HP 2.3L 4 Cylinder Engine Gasoline Fuel,A/T,Blue,Black,None reported,Yes,2017,41650,23600
+Ford,Expedition Timberline,Gasoline,3.5L V6 24V PDI DOHC Twin Turbo,10-Speed Automatic,Dark Matter Metallic,Deep Cypress,None reported,Yes,2022,30301,68420
+BMW,X1 xDrive28i,Gasoline,228.0HP 2.0L 4 Cylinder Engine Gasoline Fuel,Transmission w/Dual Shift Mode,White,Black,None reported,Yes,2019,52253,34500
+Audi,RS 7 4.0T quattro,Gasoline,4.0L V8 32V GDI DOHC Twin Turbo,1-Speed Automatic,Daytona Gray Pearl Effect,Black / Express Red,None reported,,2023,3158,128900
+Kia,Seltos S,Gasoline,146.0HP 2.0L 4 Cylinder Engine Gasoline Fuel,A/T,White,Black,None reported,Yes,2023,5182,32500
+Aston,Martin V8 Vantage Base,Gasoline,380.0HP 4.3L 8 Cylinder Engine Gasoline Fuel,6-Speed A/T,White,Black,At least 1 accident or damage reported,Yes,2008,25025,39000
+Jeep,Grand Wagoneer Series III,Gasoline,6.4 Liter,Automatic,Baltic Gray,Black,None reported,,2022,18428,83998
+Lexus,NX 200t Base,Gasoline,235.0HP 2.0L 4 Cylinder Engine Gasoline Fuel,A/T,Blue,Brown,At least 1 accident or damage reported,Yes,2016,83400,22495
+Volvo,XC90 Hybrid T8 Inscription,Plug-In Hybrid,400.0HP 2.0L 4 Cylinder Engine Plug-In Electric/Gas,8-Speed A/T,Blue,Brown,None reported,Yes,2020,44487,65000
+BMW,Z4 sDrive28i,Gasoline,240.0HP 2.0L 4 Cylinder Engine Gasoline Fuel,8-Speed A/T,Black,Beige,None reported,Yes,2016,59000,25000
+Kia,Telluride SX,Gasoline,3.8L V6 24V GDI DOHC,8-Speed Automatic,Midnight Black,Gray,None reported,,2023,9822,50998
+Audi,Q7 3.0T Prestige,Gasoline,333.0HP 3.0L V6 Cylinder Engine Gasoline Fuel,A/T,Black,Black,None reported,Yes,2018,63400,29900
+Hummer,H3 Base,Gasoline,239.0HP 3.7L 5 Cylinder Engine Gasoline Fuel,A/T,White,Black,None reported,Yes,2010,107481,13500
+Audi,S6 4.0T Premium Plus,Gasoline,450.0HP 4.0L 8 Cylinder Engine Gasoline Fuel,7-Speed A/T,White,Black,None reported,Yes,2018,61258,49999
+Land,Rover LR4 HSE LUX Landmark Edition,Gasoline,340.0HP 3.0L V6 Cylinder Engine Gasoline Fuel,8-Speed A/T,Black,Black,At least 1 accident or damage reported,Yes,2016,144000,18000
+Dodge,Durango SLT,Gasoline,335.0HP 5.7L 8 Cylinder Engine Gasoline Fuel,A/T,Beige,Beige,None reported,Yes,2004,143000,3200
+Mercedes-Benz,SL-Class SL500 Roadster,Gasoline,302.0HP 5.0L 8 Cylinder Engine Gasoline Fuel,7-Speed A/T,White,Beige,None reported,Yes,2005,127000,14000
+Mercedes-Benz,AMG GT AMG GT S,Gasoline,503.0HP 4.0L 8 Cylinder Engine Gasoline Fuel,7-Speed A/T,Red,Black,None reported,Yes,2016,9738,85500
+Audi,RS 5 2.9T,Gasoline,444.0HP 2.9L V6 Cylinder Engine Gasoline Fuel,8-Speed A/T,Black,Black,At least 1 accident or damage reported,Yes,2019,21240,59950
+BMW,135 is,Gasoline,320.0HP 3.0L Straight 6 Cylinder Engine Gasoline Fuel,6-Speed M/T,White,Beige,None reported,Yes,2013,29400,29000
+Cadillac,Escalade Premium Luxury Platinum,Gasoline,420.0HP 6.2L 8 Cylinder Engine Gasoline Fuel,10-Speed A/T,Black,Black,None reported,Yes,2021,15350,93500
+BMW,X5 M Base,Gasoline,4.4L V8 32V GDI DOHC Twin Turbo,8-Speed Automatic,Blue Metallic,Sakhir Orange,None reported,,2022,8307,98900
+Jeep,Wrangler Rubicon,Hybrid,285.0HP 3.6L V6 Cylinder Engine Gasoline/Mild Electric Hybrid,8-Speed A/T,Gray,Black,None reported,Yes,2023,7000,46000
+Porsche,Cayman Base,Gasoline,265.0HP 2.9L Flat 6 Cylinder Engine Gasoline Fuel,A/T,Red,Beige,None reported,Yes,2011,77000,32000
+Ford,F-250 XL,E85 Flex Fuel,385.0HP 6.2L 8 Cylinder Engine Flex Fuel Capability,Transmission w/Dual Shift Mode,Blue,Gray,At least 1 accident or damage reported,Yes,2014,35900,27900
+MINI,Hardtop Cooper S,Gasoline,189.0HP 2.0L 4 Cylinder Engine Gasoline Fuel,6-Speed A/T,Silver,Black,None reported,Yes,2016,41680,17495
+GMC,Yukon Denali,Gasoline,420.0HP 6.2L 8 Cylinder Engine Gasoline Fuel,10-Speed A/T,Red,Black,None reported,Yes,2019,36526,57850
+Bentley,Bentayga W12 Signature,Gasoline,600.0HP 6.0L 12 Cylinder Engine Gasoline Fuel,8-Speed A/T,White,Black,None reported,Yes,2018,31875,115785
+Ford,Mustang GT Premium,Gasoline,420.0HP 5.0L 8 Cylinder Engine Gasoline Fuel,6-Speed M/T,Black,Black,None reported,Yes,2014,37060,28500
+Lexus,LS 460 L,Gasoline,360.0HP 4.6L 8 Cylinder Engine Gasoline Fuel,8-Speed A/T,White,Beige,At least 1 accident or damage reported,Yes,2014,106731,30000
+Ford,F-150 Lariat,Gasoline,325.0HP 2.7L V6 Cylinder Engine Gasoline Fuel,A/T,Gray,Black,None reported,Yes,2018,65441,38000
+Ford,Transit-350 Base,Gasoline,310.0HP 3.5L V6 Cylinder Engine Gasoline Fuel,A/T,Black,Gray,At least 1 accident or damage reported,Yes,2015,150000,17100
+Chevrolet,Camaro Z28,Gasoline,310.0HP 5.7L 8 Cylinder Engine Gasoline Fuel,A/T,White,Black,None reported,Yes,2002,48000,21999
+BMW,M8 Gran Coupe Competition,Gasoline,617.0HP 4.4L 8 Cylinder Engine Gasoline Fuel,Transmission w/Dual Shift Mode,Gray,Black,None reported,Yes,2022,21057,99800
+Nissan,NV Passenger NV3500 HD SL V8,Gasoline,375.0HP 5.6L 8 Cylinder Engine Gasoline Fuel,A/T,Black,Gray,None reported,Yes,2020,14353,63900
+BMW,550 i xDrive,Gasoline,445.0HP 4.4L 8 Cylinder Engine Gasoline Fuel,8-Speed A/T,Black,Black,At least 1 accident or damage reported,Yes,2016,76400,31300
+GMC,Terrain SLT,Gasoline,182.0HP 2.4L 4 Cylinder Engine Gasoline Fuel,6-Speed A/T,Red,Brown,None reported,Yes,2010,32652,6500
+Ford,Explorer Limited,Gasoline,290.0HP 3.5L V6 Cylinder Engine Gasoline Fuel,Transmission w/Dual Shift Mode,Black,Black,None reported,Yes,2018,86000,26900
+Alfa,Romeo Giulia Base,Gasoline,280.0HP 2.0L 4 Cylinder Engine Gasoline Fuel,8-Speed A/T,Black,,None reported,Yes,2020,30000,28900
+Chevrolet,Camaro 2SS,Gasoline,455.0HP 6.2L 8 Cylinder Engine Gasoline Fuel,6-Speed M/T,Red,Black,None reported,Yes,2022,7458,47500
+Cadillac,CTS Base,Gasoline,270.0HP 3.0L V6 Cylinder Engine Gasoline Fuel,6-Speed A/T,Silver,Beige,At least 1 accident or damage reported,Yes,2010,81696,9499
+Ford,Ranger Edge SuperCab,Gasoline,148.0HP 3.0L V6 Cylinder Engine Gasoline Fuel,A/T,White,Gray,At least 1 accident or damage reported,Yes,2004,110000,8500
+Volkswagen,CC Sport,Gasoline,200.0HP 2.0L 4 Cylinder Engine Gasoline Fuel,M/T,White,Black,At least 1 accident or damage reported,Yes,2012,131986,9000
+Land,Rover Defender SE,Hybrid,395.0HP 3.0L Straight 6 Cylinder Engine Gasoline/Mild Electric Hybrid,A/T,Black,White,None reported,Yes,2023,8421,90000
+Jeep,Wrangler Unlimited Sport S,Gasoline,285.0HP 3.6L V6 Cylinder Engine Gasoline Fuel,A/T,Black,Black,None reported,Yes,2018,17000,38500
+Honda,Clarity Plug-In Hybrid Base,Plug-In Hybrid,212.0HP 1.5L 4 Cylinder Engine Plug-In Electric/Gas,A/T,Red,Beige,At least 1 accident or damage reported,Yes,2018,71000,17500
+BMW,X5 xDrive35i,Gasoline,3.0L I6 24V GDI DOHC Turbo,8-Speed Automatic,Imperial Blue Metallic,Black,At least 1 accident or damage reported,,2018,25348,33889
+Pontiac,GTO Base,Gasoline,400.0HP 6.0L 8 Cylinder Engine Gasoline Fuel,6-Speed M/T,Red,Red,At least 1 accident or damage reported,Yes,2005,142314,21999
+BMW,i3 120Ah w/Range Extender,Hybrid,120 AH,Automatic,Black,Black,None reported,,2020,35035,24998
+Dodge,Ram Van 1500,Gasoline,175.0HP 3.9L V6 Cylinder Engine Gasoline Fuel,A/T,Red,Beige,At least 1 accident or damage reported,Yes,2002,70000,8000
+Porsche,911 Targa 4 GTS,Gasoline,450.0HP 3.0L Flat 6 Cylinder Engine Gasoline Fuel,7-Speed A/T,Gray,Black,None reported,Yes,2018,19000,145000
+Chevrolet,Malibu LTZ,Gasoline,252.0HP 3.6L V6 Cylinder Engine Gasoline Fuel,Transmission w/Dual Shift Mode,Beige,Beige,None reported,Yes,2010,55900,8950
+BMW,M235 i,Gasoline,320.0HP 3.0L Straight 6 Cylinder Engine Gasoline Fuel,6-Speed M/T,Blue,Black,None reported,Yes,2014,125450,17200
+Scion,tC Base,Gasoline,180.0HP 2.5L 4 Cylinder Engine Gasoline Fuel,6-Speed A/T,Silver,Black,At least 1 accident or damage reported,Yes,2013,177600,7100
+BMW,328 i,Gasoline,240.0HP 2.0L 4 Cylinder Engine Gasoline Fuel,8-Speed A/T,Silver,Gray,None reported,Yes,2014,84709,13800
+Ford,Bronco Sport Base,Gasoline,1.5L I3 12V PDI DOHC Turbo,8-Speed Automatic,Shadow Black,Ebony,None reported,Yes,2022,13865,29182
+Lexus,GX 460 Base,Gasoline,4.6 Liter,Automatic,Black,Black,None reported,,2021,40906,51998
+Acura,MDX 3.7L Advance,Gasoline,300.0HP 3.7L V6 Cylinder Engine Gasoline Fuel,Transmission w/Dual Shift Mode,White,Gray,None reported,Yes,2011,137200,12000
+Ford,Explorer XLT,Gasoline,2.3L I4 16V GDI DOHC Turbo,10-Speed Automatic,Gray,Ebony,At least 1 accident or damage reported,Yes,2020,61001,28616
+Toyota,Tacoma PreRunner,Gasoline,236.0HP 4.0L V6 Cylinder Engine Gasoline Fuel,A/T,Silver,Gray,At least 1 accident or damage reported,Yes,2008,202055,8500
+RAM,1500 Laramie,Gasoline,5.7L V8 16V MPFI OHV,Automatic,Diamond Black,Black,None reported,Yes,2022,3521,51074
+RAM,1500 SLT,Gasoline,395.0HP 5.7L 8 Cylinder Engine Gasoline Fuel,A/T,Black,Gray,None reported,Yes,2017,45000,29999
+BMW,335 i xDrive,Gasoline,300.0HP 3.0L Straight 6 Cylinder Engine Gasoline Fuel,6-Speed M/T,Black,Black,None reported,Yes,2009,69764,19500
+Volkswagen,GTI Base,Gasoline,200.0HP 2.0L 4 Cylinder Engine Gasoline Fuel,6-Speed M/T,White,Black,None reported,Yes,2008,95798,9850
+Hyundai,Santa Cruz 2.5T Limited,Gasoline,2.5L I4 16V PDI DOHC Turbo,Automatic,Hampton Gray,Black,None reported,,2022,22829,34580
+Mercedes-Benz,CLS 450 Base,Hybrid,369.0HP 3.0L Straight 6 Cylinder Engine Gasoline/Mild Electric Hybrid,Transmission w/Dual Shift Mode,Yellow,Black,None reported,Yes,2019,67000,44500
+Lexus,IS 250C Base,Gasoline,204.0HP 2.5L V6 Cylinder Engine Gasoline Fuel,6-Speed M/T,Black,Beige,None reported,Yes,2010,68500,18500
+Dodge,Sprinter 2500 High Roof,Diesel,154.0HP 2.7L 5 Cylinder Engine Diesel Fuel,A/T,White,Gray,None reported,Yes,2004,55000,24000
+Jaguar,F-PACE S,Gasoline,2.0 Liter,Automatic,Santorin Black,Black,None reported,,2023,4624,56998
+Toyota,Tundra SR5,Gasoline,381.0HP 5.7L 8 Cylinder Engine Gasoline Fuel,6-Speed A/T,Gray,Gray,At least 1 accident or damage reported,Yes,2020,26300,46199
+Mercury,Marauder Base,Gasoline,302.0HP 4.6L 8 Cylinder Engine Gasoline Fuel,4-Speed A/T,Blue,Beige,At least 1 accident or damage reported,Yes,2003,90000,15500
+Acura,TL Type S,Gasoline,286.0HP 3.5L V6 Cylinder Engine Gasoline Fuel,6-Speed M/T,Red,Black,None reported,Yes,2008,116500,15999
+Kia,Seltos S,Gasoline,146.0HP 2.0L 4 Cylinder Engine Gasoline Fuel,A/T,Blue,Black,None reported,Yes,2021,16100,25500
+Buick,Enclave Premium,Gasoline,3.6L V6 24V GDI DOHC,9-Speed Automatic,Dark Moon Blue Metallic,Dark Galvanized,At least 1 accident or damage reported,Yes,2020,87555,31650
+Volkswagen,Golf GTI 2.0T SE w/Performance Package 4-Door,Gasoline,220.0HP 2.0L 4 Cylinder Engine Gasoline Fuel,Transmission w/Dual Shift Mode,Gray,Black,None reported,Yes,2016,59250,18999
+Buick,Encore GX Essence,Gasoline,1.3L I3 12V MPFI DOHC Turbo,Automatic CVT,Satin Steel Metallic,Ebony,None reported,,2020,35569,21999
+Maserati,GranTurismo Base,Gasoline,444.0HP 4.7L 8 Cylinder Engine Gasoline Fuel,6-Speed A/T,White,Red,None reported,Yes,2015,28000,44999
+Ford,Explorer Limited,Gasoline,290.0HP 3.5L V6 Cylinder Engine Gasoline Fuel,6-Speed A/T,Gray,Black,None reported,Yes,2017,152000,15499
+Dodge,Charger R/T,Gasoline,370.0HP 5.7L 8 Cylinder Engine Gasoline Fuel,5-Speed A/T,White,Black,At least 1 accident or damage reported,Yes,2012,122000,13500
+Land,Rover Discovery S,Gasoline,217.0HP 4.6L 8 Cylinder Engine Gasoline Fuel,A/T,White,Beige,At least 1 accident or damage reported,Yes,2003,121886,6000
+Chevrolet,Avalanche 1500 LT,E85 Flex Fuel,320.0HP 5.3L 8 Cylinder Engine Flex Fuel Capability,A/T,Black,Black,None reported,Yes,2012,148000,18000
+Lincoln,MKC Reserve,Gasoline,2.3L I4 16V GDI DOHC Turbo,6-Speed Automatic,Black,,,,2019,35469,30890
+Nissan,Kicks S,Gasoline,1.6L I4 16V MPFI DOHC,Automatic CVT,Electric Blue Metallic,Charcoal,None reported,,2022,15577,19599
+Mercedes-Benz,Sprinter High Roof,Diesel,188.0HP 3.0L V6 Cylinder Engine Diesel Fuel,A/T,White,Gray,None reported,Yes,2015,1500,39500
+Mercedes-Benz,GL-Class GL 450 4MATIC,Gasoline,362.0HP 4.6L 8 Cylinder Engine Gasoline Fuel,7-Speed A/T,Black,Black,None reported,Yes,2013,63300,22800
+Volvo,XC60 T6 Inscription,Gasoline,330.0HP 2.0L 4 Cylinder Engine Gasoline Fuel,A/T,Silver,Black,None reported,Yes,2019,20623,36800
+Audi,RS 7 4.0T Prestige,Gasoline,560.0HP 4.0L 8 Cylinder Engine Gasoline Fuel,8-Speed A/T,Gray,Black,None reported,Yes,2016,31500,67000
+Honda,Civic LX,Gasoline,158.0HP 2.0L 4 Cylinder Engine Gasoline Fuel,A/T,Blue,Black,None reported,Yes,2016,111000,13000
+Lexus,IS 300 Base,Gasoline,260.0HP 3.5L V6 Cylinder Engine Gasoline Fuel,Transmission w/Dual Shift Mode,White,Black,None reported,Yes,2018,70891,28995
+GMC,Yukon Denali,Gasoline,420.0HP 6.2L 8 Cylinder Engine Gasoline Fuel,8-Speed A/T,Black,Black,None reported,Yes,2016,107750,35500
+Ford,Explorer XLT,Gasoline,290.0HP 3.5L V6 Cylinder Engine Gasoline Fuel,6-Speed A/T,White,Gray,At least 1 accident or damage reported,Yes,2013,82900,16000
+BMW,M3 CS,Gasoline,453.0HP 3.0L Straight 6 Cylinder Engine Gasoline Fuel,Transmission w/Dual Shift Mode,White,Black,None reported,Yes,2018,32000,70000
+Honda,CR-V LX,Gasoline,160.0HP 2.4L 4 Cylinder Engine Gasoline Fuel,M/T,Gray,Gray,None reported,Yes,2004,176261,3750
+BMW,X6 M Base,Gasoline,600.0HP 4.4L 8 Cylinder Engine Gasoline Fuel,Transmission w/Dual Shift Mode,Gray,Gray,None reported,Yes,2023,7000,144900
+Volvo,XC70 T6 Platinum,Gasoline,300.0HP 3.0L Straight 6 Cylinder Engine Gasoline Fuel,A/T,Silver,Black,At least 1 accident or damage reported,Yes,2012,69000,15900
+GMC,Terrain SLE,Gasoline,182.0HP 2.4L 4 Cylinder Engine Gasoline Fuel,A/T,Brown,Gray,None reported,Yes,2010,81500,12250
+Lexus,RC 350 Base,Gasoline,3.5L V6 24V PDI DOHC,6-Speed Automatic,Black,Black,None reported,,2015,73800,26999
+Ford,F-150 Platinum,Gasoline,375.0HP 3.5L V6 Cylinder Engine Gasoline Fuel,A/T,Gold,Black,At least 1 accident or damage reported,Yes,2018,60660,46900
+Porsche,911 Carrera Cabriolet,Gasoline,300.0HP 3.4L Flat 6 Cylinder Engine Gasoline Fuel,6-Speed M/T,Black,Black,None reported,Yes,2001,21450,36000
+Porsche,Cayman Base,Gasoline,275.0HP 2.7L Flat 6 Cylinder Engine Gasoline Fuel,Transmission w/Dual Shift Mode,Red,Black,At least 1 accident or damage reported,Yes,2014,79000,42999
+Toyota,Land Cruiser Base,Gasoline,381.0HP 5.7L 8 Cylinder Engine Gasoline Fuel,A/T,Black,Brown,At least 1 accident or damage reported,Yes,2017,65000,65000
+Alfa,Romeo Giulia Ti,Gasoline,280.0HP 2.0L 4 Cylinder Engine Gasoline Fuel,8-Speed A/T,White,Black,None reported,Yes,2019,21400,28500
+Chrysler,300C Base,Gasoline,292.0HP 3.6L V6 Cylinder Engine Gasoline Fuel,8-Speed A/T,White,Beige,None reported,Yes,2013,87500,13750
+Ford,F-150 Raptor,Gasoline,450.0HP 3.5L V6 Cylinder Engine Gasoline Fuel,A/T,Blue,Black,None reported,Yes,2020,33000,62999
+BMW,325 i,Gasoline,184.0HP 2.5L Straight 6 Cylinder Engine Gasoline Fuel,5-Speed M/T,Silver,Black,At least 1 accident or damage reported,Yes,2003,142000,4800
+Acura,ILX 2.0L w/Premium Package,Gasoline,150.0HP 2.0L 4 Cylinder Engine Gasoline Fuel,Transmission w/Dual Shift Mode,White,Black,At least 1 accident or damage reported,Yes,2013,198000,11000
+Chevrolet,Silverado 1500 LT Crew Cab,Gasoline,345.0HP 6.0L 8 Cylinder Engine Gasoline Fuel,A/T,Black,Black,At least 1 accident or damage reported,Yes,2006,215000,6995
+Jeep,Grand Cherokee Limited,Gasoline,3.6L V6 24V MPFI DOHC,8-Speed Automatic,Bright White Clearcoat,Global Black,None reported,,2022,12050,41599
+Toyota,Highlander Hybrid Limited,Hybrid,306.0HP 3.5L V6 Cylinder Engine Gas/Electric Hybrid,CVT Transmission,Brown,Beige,None reported,Yes,2018,62200,35707
+Porsche,Macan GTS,Gasoline,2.9L V6 24V GDI DOHC Twin Turbo,7-Speed Automatic with Auto-Shift,Chalk,Black,None reported,,2023,6483,96900
+Mercedes-Benz,SL-Class SL 550,Gasoline,429.0HP 4.6L 8 Cylinder Engine Gasoline Fuel,7-Speed A/T,Black,Beige,None reported,Yes,2013,72500,31450
+Ford,F-150 Raptor,Gasoline,450.0HP 3.5L V6 Cylinder Engine Gasoline Fuel,10-Speed A/T,Black,Black,None reported,Yes,2018,64517,47995
+Porsche,Boxster S,Gasoline,3.2L H6 24V MPFI DOHC,6-Speed Manual,Silver,Black,At least 1 accident or damage reported,Yes,2003,138202,22550
+Audi,A8 L 4.0T,Gasoline,450.0HP 4.0L 8 Cylinder Engine Gasoline Fuel,8-Speed A/T,Black,Black,At least 1 accident or damage reported,Yes,2016,142666,22000
+Land,Rover Range Rover Sport HSE,Gasoline,"5L V-8 gasoline direct injection, DOHC, variable valve control,","Auto, 6-Spd w/CmdShft",Fuji White,,None reported,,2013,81648,15900
+BMW,Z4 sDrive28i,Gasoline,240.0HP 2.0L 4 Cylinder Engine Gasoline Fuel,6-Speed M/T,Black,White,None reported,Yes,2015,57550,29995
+GMC,Sierra 2500 Base,Gasoline,401.0HP 6.6L 8 Cylinder Engine Gasoline Fuel,A/T,White,Black,None reported,Yes,2021,8210,55000
+Nissan,Murano SV,Gasoline,3.5L V6 24V MPFI DOHC,Automatic CVT,Brilliant Silver Metallic,Graphite,None reported,Yes,2020,47147,23625
+MINI,Cooper S Base,Gasoline,172.0HP 1.6L 4 Cylinder Engine Gasoline Fuel,6-Speed M/T,Yellow,Black,None reported,Yes,2007,45000,7900
+Hyundai,Palisade SEL,Gasoline,291.0HP 3.8L V6 Cylinder Engine Gasoline Fuel,A/T,White,Black,None reported,Yes,2020,69487,32000
+Ford,F-250 Lariat,Diesel,450.0HP 6.7L 8 Cylinder Engine Diesel Fuel,6-Speed A/T,White,Black,At least 1 accident or damage reported,Yes,2019,85000,55000
+Bentley,Bentayga S,Gasoline,4.0L V8 32V GDI DOHC Twin Turbo,8-Speed Automatic,Beluga Black,Hotspur,None reported,Yes,2023,2600,239995
+Land,Rover LR4 HSE,Gasoline,375.0HP 5.0L 8 Cylinder Engine Gasoline Fuel,A/T,White,Black,None reported,Yes,2013,79800,29990
+Lexus,RX 350 Base,Gasoline,3.5L V6 24V PDI DOHC,8-Speed Automatic,Eminent White Pearl,Black,None reported,,2021,30761,44950
+Bentley,Continental GT Base,Gasoline,550.0HP 6.0L 12 Cylinder Engine Gasoline Fuel,A/T,Silver,Black,None reported,Yes,2004,69600,37900
+Nissan,Altima 2.5 S,Gasoline,182.0HP 2.5L 4 Cylinder Engine Gasoline Fuel,A/T,Black,Black,At least 1 accident or damage reported,Yes,2015,149800,11600
+Ford,Focus ST Base,Gasoline,252.0HP 2.0L 4 Cylinder Engine Gasoline Fuel,6-Speed M/T,Silver,Gray,None reported,Yes,2014,110000,9495
+Chrysler,300C Base,Gasoline,340.0HP 5.7L 8 Cylinder Engine Gasoline Fuel,5-Speed A/T,Gray,Black,None reported,Yes,2007,86000,15000
+Nissan,Leaf SV PLUS,,Electric,1-Speed Automatic,Brilliant Silver Metallic,Black,None reported,Yes,2023,5121,28196
+Mercedes-Benz,AMG GT 53 Base,Hybrid,429.0HP 3.0L Straight 6 Cylinder Engine Gasoline/Mild Electric Hybrid,9-Speed A/T,Gray,Black,None reported,Yes,2020,22000,83999
+Buick,Enclave 1XL,Gasoline,288.0HP 3.6L V6 Cylinder Engine Gasoline Fuel,6-Speed A/T,Gold,Beige,At least 1 accident or damage reported,Yes,2011,170000,4000
+BMW,330 i xDrive,Gasoline,248.0HP 2.0L 4 Cylinder Engine Gasoline Fuel,8-Speed A/T,Black,Beige,None reported,Yes,2018,117000,17000
+BMW,M3 Base,Gasoline,414.0HP 4.0L 8 Cylinder Engine Gasoline Fuel,6-Speed M/T,Silver,Black,At least 1 accident or damage reported,Yes,2011,105000,21900
+Toyota,Sequoia SR5,Gasoline,273.0HP 4.7L 8 Cylinder Engine Gasoline Fuel,A/T,Black,Beige,None reported,Yes,2007,136000,12500
+Audi,TT RS 2.5T,Gasoline,400.0HP 2.5L 5 Cylinder Engine Gasoline Fuel,Transmission w/Dual Shift Mode,Gray,Gray,None reported,Yes,2018,20675,76000
+Hyundai,Tucson SEL,Gasoline,2.5L I4 16V PDI DOHC,8-Speed Automatic,Portofino Gray,Black,None reported,,2022,13666,27999
+Cadillac,Escalade ESV Platinum Edition,E85 Flex Fuel,403.0HP 6.2L 8 Cylinder Engine Flex Fuel Capability,A/T,Black,Black,,,2013,119000,20500
+GMC,Acadia SLT-2,Gasoline,288.0HP 3.6L V6 Cylinder Engine Gasoline Fuel,6-Speed A/T,White,Brown,None reported,Yes,2013,115000,14000
+Audi,Q5 2.0T Premium Plus,E85 Flex Fuel,220.0HP 2.0L 4 Cylinder Engine Flex Fuel Capability,8-Speed A/T,Gray,Brown,At least 1 accident or damage reported,Yes,2015,54700,20995
+Ford,Excursion Limited 4WD,Diesel,325.0HP 6.0L 8 Cylinder Engine Diesel Fuel,A/T,Black,Beige,At least 1 accident or damage reported,Yes,2003,245000,17999
+Lexus,NX 350h Premium,Hybrid,240.0HP 2.5L 4 Cylinder Engine Gas/Electric Hybrid,A/T,Black,Black,None reported,Yes,2024,300,50999
+Chevrolet,Traverse LS,Gasoline,3.6L V6 24V GDI DOHC,Automatic,Northsky Blue Metallic,Jet Black,None reported,,2022,32117,33299
+Toyota,4Runner Limited,Gasoline,270.0HP 4.0L V6 Cylinder Engine Gasoline Fuel,A/T,Gray,Red,None reported,Yes,2014,65000,27999
+Jeep,Wrangler Sport,Gasoline,285.0HP 3.6L V6 Cylinder Engine Gasoline Fuel,5-Speed A/T,White,Black,None reported,Yes,2016,41000,25000
+Maserati,Quattroporte Base,Gasoline,394.0HP 4.2L 8 Cylinder Engine Gasoline Fuel,Transmission w/Dual Shift Mode,Red,Beige,At least 1 accident or damage reported,Yes,2005,32000,2954083
+Volkswagen,Golf R 4-Door w/DCC & Navigation,Gasoline,292.0HP 2.0L 4 Cylinder Engine Gasoline Fuel,7-Speed A/T,White,Black,At least 1 accident or damage reported,Yes,2018,36000,32000
+Mercedes-Benz,AMG C 43 Base 4MATIC,Gasoline,362.0HP 3.0L V6 Cylinder Engine Gasoline Fuel,9-Speed A/T,White,Black,At least 1 accident or damage reported,Yes,2017,39000,39000
+Subaru,BRZ Premium,Gasoline,228.0HP 2.4L 4 Cylinder Engine Gasoline Fuel,6-Speed M/T,Black,Black,None reported,Yes,2023,5800,29990
+Mitsubishi,Eclipse GT,Gasoline,200.0HP 3.0L V6 Cylinder Engine Gasoline Fuel,4-Speed A/T,Gray,Black,At least 1 accident or damage reported,Yes,2003,146000,4200
+Hummer,H2 SUT,Gasoline,325.0HP 6.0L 8 Cylinder Engine Gasoline Fuel,4-Speed A/T,Red,Beige,None reported,Yes,2006,89900,29994
+Subaru,Impreza 2.0i,Gasoline,152.0HP 2.0L 4 Cylinder Engine Gasoline Fuel,CVT Transmission,Silver,Black,At least 1 accident or damage reported,Yes,2018,93000,16000
+Acura,ILX Premium & A-SPEC Packages,Gasoline,201.0HP 2.4L 4 Cylinder Engine Gasoline Fuel,8-Speed A/T,Gray,Black,None reported,Yes,2019,19500,25000
+BMW,X5 xDrive35i,Gasoline,300.0HP 3.0L Straight 6 Cylinder Engine Gasoline Fuel,8-Speed A/T,Black,Black,None reported,Yes,2016,89000,24000
+Cadillac,Escalade Sport Platinum,Gasoline,420.0HP 6.2L 8 Cylinder Engine Gasoline Fuel,A/T,White,Black,At least 1 accident or damage reported,Yes,2021,38500,94995
+Buick,LaCrosse CX,Gasoline,200.0HP 3.8L V6 Cylinder Engine Gasoline Fuel,4-Speed A/T,Red,Gray,None reported,Yes,2007,53000,6500
+Porsche,Cayenne S,Gasoline,400.0HP 4.8L 8 Cylinder Engine Gasoline Fuel,8-Speed A/T,Green,Gray,None reported,Yes,2013,92000,23000
+Hyundai,Tucson Limited,Gasoline,175.0HP 1.6L 4 Cylinder Engine Gasoline Fuel,7-Speed A/T,Brown,Beige,None reported,Yes,2016,138000,10990
+Tesla,Model Y Performance,,455.0HP Electric Motor Electric Fuel System,1-Speed A/T,Silver,Black,None reported,Yes,2020,39000,43000
+BMW,X3 xDrive30i,Gasoline,248.0HP 2.0L 4 Cylinder Engine Gasoline Fuel,8-Speed A/T,Black,Brown,None reported,Yes,2021,27000,38400
+Toyota,Tundra Hybrid TRD Pro,Hybrid,437.0HP 3.4L V6 Cylinder Engine Gas/Electric Hybrid,10-Speed A/T,Orange,,None reported,Yes,2022,7000,75500
+Rolls-Royce,Phantom,Gasoline,6.8L V12 48V GDI DOHC Twin Turbo,8-Speed Automatic,,,None reported,Yes,2018,7585,599000
+Mitsubishi,Outlander Sport ES,Gasoline,166.0HP 2.4L 4 Cylinder Engine Gasoline Fuel,CVT Transmission,Silver,Black,At least 1 accident or damage reported,Yes,2015,98385,10500
+Chevrolet,Camaro 2SS,Gasoline,455.0HP 6.2L 8 Cylinder Engine Gasoline Fuel,8-Speed A/T,White,Black,None reported,Yes,2018,26000,39000
+Porsche,Panamera Platinum Edition,Gasoline,325.0HP 2.9L V6 Cylinder Engine Gasoline Fuel,8-Speed A/T,Green,Black,None reported,Yes,2022,13500,86999
+Mercedes-Benz,CLA-Class CLA 250,Gasoline,208.0HP 2.0L 4 Cylinder Engine Gasoline Fuel,A/T,Red,Black,At least 1 accident or damage reported,Yes,2015,76753,15999
+Ford,Mustang GT Premium,Gasoline,412.0HP 5.0L 8 Cylinder Engine Gasoline Fuel,6-Speed A/T,Silver,Black,None reported,Yes,2013,18000,29000
+Subaru,BRZ Limited,Gasoline,228.0HP 2.4L 4 Cylinder Engine Gasoline Fuel,Transmission w/Dual Shift Mode,Gray,,None reported,Yes,2022,10500,32500
+smart,ForTwo Pure,Gasoline,70.0HP 1.0L 3 Cylinder Engine Gasoline Fuel,5-Speed A/T,Blue,Gray,None reported,Yes,2008,61595,5000
+INFINITI,Q50 Hybrid Sport,Hybrid,354.0HP 3.5L V6 Cylinder Engine Gas/Electric Hybrid,7-Speed A/T,Black,Black,None reported,Yes,2015,88900,15500
+Toyota,Highlander XLE,Gasoline,295.0HP 3.5L V6 Cylinder Engine Gasoline Fuel,Transmission w/Dual Shift Mode,Gray,Gray,None reported,Yes,2022,31000,43000
+Jeep,Gladiator Sport S,Gasoline,285.0HP 3.6L V6 Cylinder Engine Gasoline Fuel,A/T,Green,Black,None reported,Yes,2022,23000,43000
+Ford,Shelby GT500 Base,Gasoline,760.0HP 5.2L 8 Cylinder Engine Gasoline Fuel,Transmission w/Dual Shift Mode,Gray,Black,None reported,Yes,2022,2050,94999
+Porsche,Macan Base,Gasoline,252.0HP 2.0L 4 Cylinder Engine Gasoline Fuel,7-Speed A/T,Black,Black,None reported,Yes,2018,82300,35000
+Ford,Bronco Heritage Edition Advanced,Gasoline,275.0HP 2.3L 4 Cylinder Engine Gasoline Fuel,7-Speed M/T,Red,,None reported,Yes,2023,1500,60000
+Hyundai,Accent GLS,Gasoline,138.0HP 1.6L 4 Cylinder Engine Gasoline Fuel,6-Speed A/T,Silver,Gray,At least 1 accident or damage reported,Yes,2013,117500,6500
+Kia,Forte LX,Gasoline,"2L I-4 DOHC, D-CVVT variable valve control, engine with 147HP",Automatic,Silky Silver,Black,None reported,,2018,47466,14699
+Kia,K5 EX,Gasoline,1.6L I4 16V GDI DOHC Turbo,8-Speed Automatic,Glacial White Pearl,Black,None reported,,2021,11154,28998
+Ferrari,F430 Berlinetta,Gasoline,483.0HP 4.3L 8 Cylinder Engine Gasoline Fuel,Transmission w/Dual Shift Mode,White,Red,None reported,Yes,2005,38686,99999
+Rivian,R1S Launch Edition,,835.0HP Electric Motor Electric Fuel System,1-Speed A/T,Blue,Gray,None reported,Yes,2023,299,92500
+Ford,F-250 XL,E85 Flex Fuel,385.0HP 6.2L 8 Cylinder Engine Flex Fuel Capability,A/T,White,Gray,None reported,Yes,2020,36000,44000
+Land,Rover Range Rover Sport HSE,Gasoline,340.0HP 3.0L V6 Cylinder Engine Gasoline Fuel,Transmission w/Dual Shift Mode,White,Black,None reported,Yes,2019,42000,48990
+Mazda,CX-30 2.5 S Select Package,Gasoline,186.0HP 2.5L 4 Cylinder Engine Gasoline Fuel,6-Speed A/T,Black,Black,None reported,Yes,2022,4004,25500
+Mercedes-Benz,Metris Base,Gasoline,208.0HP 2.0L 4 Cylinder Engine Gasoline Fuel,7-Speed A/T,Black,Beige,None reported,Yes,2020,14000,48000
+Lexus,NX 200t Base,Gasoline,235.0HP 2.0L 4 Cylinder Engine Gasoline Fuel,A/T,Gray,Orange,At least 1 accident or damage reported,Yes,2015,124250,17900
+Ford,Bronco Big Bend Advanced,Gasoline,315.0HP 2.7L V6 Cylinder Engine Gasoline Fuel,10-Speed A/T,Gray,Black,None reported,Yes,2023,11500,54490
+Dodge,Challenger SRT 392,,,8-Speed A/T,Black,Black,At least 1 accident or damage reported,Yes,2016,37700,38000
+MINI,Convertible John Cooper Works,Gasoline,228.0HP 2.0L 4 Cylinder Engine Gasoline Fuel,6-Speed A/T,Black,Black,At least 1 accident or damage reported,Yes,2017,24280,29000
+INFINITI,QX60 Base,Gasoline,295.0HP 3.5L V6 Cylinder Engine Gasoline Fuel,Transmission w/Dual Shift Mode,White,Beige,None reported,Yes,2017,89106,18000
+Rivian,R1T Launch Edition,,835.0HP Electric Motor Electric Fuel System,A/T,Gray,Black,None reported,Yes,2022,8681,82000
+Mazda,Mazda3 i Touring,Gasoline,155.0HP 2.0L 4 Cylinder Engine Gasoline Fuel,Transmission w/Dual Shift Mode,Black,,None reported,Yes,2012,144900,6000
+BMW,M4 Base,Gasoline,425.0HP 3.0L Straight 6 Cylinder Engine Gasoline Fuel,6-Speed M/T,White,White,None reported,Yes,2018,10950,60995
+Ford,Mustang GT,Gasoline,225.0HP 4.6L 8 Cylinder Engine Gasoline Fuel,A/T,Silver,Black,None reported,Yes,1998,49170,12500
+INFINITI,G35 Base,Gasoline,260.0HP 3.5L V6 Cylinder Engine Gasoline Fuel,5-Speed A/T,Beige,Beige,None reported,Yes,2004,130000,7500
+BMW,328 i,Gasoline,190.0HP 2.8L Straight 6 Cylinder Engine Gasoline Fuel,5-Speed M/T,Red,Black,At least 1 accident or damage reported,Yes,1997,206000,15900
+Jeep,Wrangler Sahara,Gasoline,202.0HP 3.8L V6 Cylinder Engine Gasoline Fuel,A/T,Silver,,At least 1 accident or damage reported,Yes,2008,140000,9000
+Land,Rover Defender S,Gasoline,296.0HP 2.0L 4 Cylinder Engine Gasoline Fuel,8-Speed A/T,White,Black,None reported,Yes,2023,15840,69900
+Mercedes-Benz,Metris Base,Gasoline,208.0HP 2.0L 4 Cylinder Engine Gasoline Fuel,A/T,White,Black,None reported,Yes,2016,17340,29000
+RAM,2500 SLT,Gasoline,410.0HP 6.4L 8 Cylinder Engine Gasoline Fuel,A/T,Black,Gray,None reported,Yes,2014,84500,34000
+Cadillac,CTS 3.6L Premium,Gasoline,321.0HP 3.6L V6 Cylinder Engine Gasoline Fuel,6-Speed A/T,Red,Black,None reported,Yes,2014,69001,19500
+GMC,HUMMER EV Edition 1,,Electric Motor Electric Fuel System,A/T,White,Black,,,2023,940,146000
+Mercedes-Benz,S-Class S 550,Gasoline,449.0HP 4.7L 8 Cylinder Engine Gasoline Fuel,7-Speed A/T,Black,Black,None reported,Yes,2016,78101,34500
+BMW,i3 94 Ah,,170.0HP 0.65L Electric Motor Electric Fuel System,1-Speed A/T,Black,,None reported,Yes,2017,43000,16500
+Tesla,Model X 100D,,518.0HP Electric Motor Electric Fuel System,1-Speed A/T,Gray,White,None reported,Yes,2018,23250,57000
+Honda,Accord Hybrid Base,Hybrid,2.0L I4 16V MPFI DOHC Hybrid,Automatic CVT,Lunar Silver Metallic,Gray,None reported,,2021,33523,28748
+Porsche,Macan Base,Gasoline,252.0HP 2.0L 4 Cylinder Engine Gasoline Fuel,7-Speed A/T,Gray,Black,None reported,Yes,2017,40600,32000
+Ford,Mustang V6,Gasoline,305.0HP 3.7L V6 Cylinder Engine Gasoline Fuel,6-Speed M/T,Black,Black,At least 1 accident or damage reported,Yes,2013,57912,18750
+Honda,Civic Sport,Gasoline,1.5L I4 16V GDI DOHC Turbo,Automatic CVT,White,Sport,At least 1 accident or damage reported,Yes,2020,121212,18387
+Toyota,Camry XSE,Gasoline,3.5 Liter,Automatic,Red,Black,None reported,,2022,19361,38298
+BMW,X4 xDrive30i,Gasoline,248.0HP 2.0L 4 Cylinder Engine Gasoline Fuel,A/T,Blue,Brown,None reported,Yes,2022,34800,46000
+Toyota,RAV4 Base,Gasoline,179.0HP 2.5L 4 Cylinder Engine Gasoline Fuel,4-Speed A/T,Black,Black,At least 1 accident or damage reported,Yes,2010,123620,9900
+Mazda,Mazda3 s Sport,Gasoline,156.0HP 2.3L 4 Cylinder Engine Gasoline Fuel,5-Speed M/T,Red,Black,None reported,Yes,2008,77700,6300
+Chevrolet,Silverado 1500 1LT,E85 Flex Fuel,285.0HP 4.3L V6 Cylinder Engine Flex Fuel Capability,A/T,Red,Gray,None reported,Yes,2018,81000,32000
+Lexus,GS 350 Base,Gasoline,311.0HP 3.5L V6 Cylinder Engine Gasoline Fuel,Transmission w/Dual Shift Mode,Silver,Black,None reported,Yes,2016,128032,18000
+Audi,A8 L 55,Hybrid,335.0HP 3.0L V6 Cylinder Engine Gasoline/Mild Electric Hybrid,8-Speed A/T,Black,Black,None reported,Yes,2019,35580,49500
+Land,Rover Defender S,Gasoline,296.0HP 2.0L 4 Cylinder Engine Gasoline Fuel,A/T,White,Black,None reported,Yes,2023,15200,62999
+Hyundai,Elantra N Base,Gasoline,276.0HP 2.0L 4 Cylinder Engine Gasoline Fuel,Transmission w/Dual Shift Mode,Black,Black,None reported,Yes,2022,11650,32300
+Chrysler,200 Limited,,,A/T,Black,Black,None reported,Yes,2017,100600,10000
+Toyota,4Runner Venture Special Edition,Gasoline,"4L V-6 DOHC, VVT-i variable valve control, regular unleaded, eng",Automatic,,Black/Graphite,None reported,,2021,28567,44775
+Chrysler,300C SRT8,Gasoline,425.0HP 6.1L 8 Cylinder Engine Gasoline Fuel,5-Speed A/T,Silver,Black,At least 1 accident or damage reported,Yes,2006,43000,19995
+Volvo,XC40 T5 Momentum,Gasoline,2.0L I4 16V GDI DOHC Turbo,8-Speed Automatic,White,Charcoal,None reported,,2020,56536,26599
+Mercedes-Benz,Sprinter 3500XD High Roof,Diesel,188.0HP 3.0L V6 Cylinder Engine Diesel Fuel,7-Speed A/T,White,Black,None reported,Yes,2021,33300,45000
+Audi,A4 2.0T Titanium Premium,Gasoline,188.0HP 2.0L 4 Cylinder Engine Gasoline Fuel,7-Speed A/T,White,Gray,None reported,Yes,2019,7300,27900
+Land,Rover Discovery Sport SE R-Dynamic,Gasoline,2.0 Liter,Automatic,White,Black,None reported,,2020,21240,37998
+MINI,Cooper S Base,Gasoline,181.0HP 1.6L 4 Cylinder Engine Gasoline Fuel,6-Speed A/T,White,Black,None reported,Yes,2012,152000,9000
+Lincoln,LS V8,Gasoline,252.0HP 3.9L 8 Cylinder Engine Gasoline Fuel,A/T,Silver,Black,At least 1 accident or damage reported,Yes,2002,42000,11000
+Jeep,Gladiator Overland,Gasoline,285.0HP 3.6L V6 Cylinder Engine Gasoline Fuel,A/T,Black,Black,None reported,Yes,2021,4100,55000
+Cadillac,CT5 Premium Luxury,Gasoline,237.0HP 2.0L 4 Cylinder Engine Gasoline Fuel,A/T,White,Beige,None reported,Yes,2023,6090,46900
+Chevrolet,Impala Base,Gasoline,180.0HP 3.4L V6 Cylinder Engine Gasoline Fuel,A/T,Beige,Beige,None reported,Yes,2004,64500,5900
+RAM,1500 Laramie,Gasoline,5.7L V8 16V MPFI OHV,8-Speed Automatic,Delmonico Red Pearlcoat,Black,None reported,Yes,2021,38012,45277
+BMW,528 i,Gasoline,240.0HP 2.0L 4 Cylinder Engine Gasoline Fuel,8-Speed A/T,Silver,Black,At least 1 accident or damage reported,Yes,2016,82000,16995
+Cadillac,Escalade ESV Platinum,Gasoline,420.0HP 6.2L 8 Cylinder Engine Gasoline Fuel,10-Speed A/T,Black,Black,None reported,Yes,2018,67726,52000
+Jeep,Wrangler Sport,Gasoline,2.0L I4 16V GDI DOHC Turbo,8-Speed Automatic,Black Clearcoat,Black,None reported,Yes,2020,26315,31871
+Chevrolet,Silverado 1500 1LT,Gasoline,355.0HP 5.3L 8 Cylinder Engine Gasoline Fuel,6-Speed A/T,Gray,Gray,None reported,Yes,2017,89000,29999
+BMW,X5 xDrive40i,Gasoline,335.0HP 3.0L Straight 6 Cylinder Engine Gasoline Fuel,8-Speed A/T,Black,Black,At least 1 accident or damage reported,Yes,2020,37000,50000
+Kia,Sportage S,Gasoline,2.4L I4 16V GDI DOHC,6-Speed Automatic,Hyper Red,Black,None reported,Yes,2021,16949,24995
+Dodge,Challenger R/T,Gasoline,372.0HP 5.7L 8 Cylinder Engine Gasoline Fuel,8-Speed A/T,Gray,Black,None reported,Yes,2020,54000,34000
+Jaguar,XJ6 Vanden Plas,,,A/T,Gold,,None reported,Yes,1995,70000,19000
+Mercedes-Benz,GLC 300 Base,Gasoline,255.0HP 2.0L 4 Cylinder Engine Gasoline Fuel,A/T,Gold,Beige,None reported,Yes,2020,42717,33500
+BMW,M3 Competition,Gasoline,503.0HP 3.0L Straight 6 Cylinder Engine Gasoline Fuel,8-Speed A/T,Gray,Orange,None reported,Yes,2022,14269,80000
+BMW,i8 Base,Plug-In Hybrid,369.0HP 1.5L 3 Cylinder Engine Plug-In Electric/Gas,6-Speed A/T,Black,Black,,,2019,18421,85000
+GMC,Yukon SLT,Gasoline,275.0HP 4.8L 8 Cylinder Engine Gasoline Fuel,4-Speed A/T,Gray,Beige,None reported,Yes,2002,222600,4999
+RAM,1500 Limited,Gasoline,395.0HP 5.7L 8 Cylinder Engine Gasoline Fuel,8-Speed A/T,Gray,Black,At least 1 accident or damage reported,Yes,2019,29000,49500
+Land,Rover LR2 Base,Gasoline,240.0HP 2.0L 4 Cylinder Engine Gasoline Fuel,6-Speed A/T,White,Beige,None reported,Yes,2015,112465,11995
+Bentley,Bentayga Onyx Edition,Gasoline,600.0HP 6.0L 12 Cylinder Engine Gasoline Fuel,8-Speed A/T,Black,Brown,None reported,Yes,2018,18500,115000
+Audi,Q5 2.0T Premium Plus,E85 Flex Fuel,220.0HP 2.0L 4 Cylinder Engine Flex Fuel Capability,A/T,White,Beige,At least 1 accident or damage reported,Yes,2016,52105,20499
+Hyundai,Genesis 3.8,Gasoline,311.0HP 3.8L V6 Cylinder Engine Gasoline Fuel,A/T,Black,Black,At least 1 accident or damage reported,Yes,2015,92225,17000
+BMW,X7 M50i,Gasoline,4.4 Liter Twin Turbo,Automatic,Gray,Black,None reported,,2021,7121,94998
+Audi,A7 3.0T Premium Plus,Gasoline,340.0HP 3.0L V6 Cylinder Engine Gasoline Fuel,A/T,Silver,Black,None reported,Yes,2018,45843,37000
+Toyota,C-HR LE,Gasoline,2.0 Liter,CVT-F,,,None reported,,2021,13180,23998
+Audi,S3 2.0T Premium Plus,Gasoline,292.0HP 2.0L 4 Cylinder Engine Gasoline Fuel,6-Speed A/T,Blue,Black,None reported,Yes,2017,84000,31000
+Honda,Prelude Type SH,Gasoline,200.0HP 2.2L 4 Cylinder Engine Gasoline Fuel,5-Speed M/T,Red,Black,None reported,Yes,2001,125000,18000
+Jeep,Grand Cherokee Summit,Gasoline,5.7L V8 16V MPFI OHV,8-Speed Automatic,Granite Crystal Clearcoat Metallic,Black,None reported,,2020,31349,39366
+Chevrolet,Silverado 1500 Base,Gasoline,255.0HP 4.8L 8 Cylinder Engine Gasoline Fuel,A/T,White,Gray,None reported,Yes,1999,88750,6800
+Jeep,Wagoneer Series III,Gasoline,5.7L V8 16V MPFI OHV,8-Speed Automatic,Velvet Red Pearlcoat,Global Black,None reported,Yes,2022,9099,68362
+Ford,Thunderbird Deluxe,Gasoline,280.0HP 3.9L 8 Cylinder Engine Gasoline Fuel,A/T,Gray,Black,None reported,Yes,2004,79635,13500
+BMW,X5 xDrive50i,Gasoline,445.0HP 4.4L 8 Cylinder Engine Gasoline Fuel,Transmission w/Dual Shift Mode,Black,Black,None reported,Yes,2016,79995,23995
+RAM,ProMaster 2500 High Roof,Gasoline,280.0HP 3.6L V6 Cylinder Engine Gasoline Fuel,A/T,White,Black,At least 1 accident or damage reported,Yes,2019,31681,33500
+RAM,1500 Classic Warlock,E85 Flex Fuel,3.6L V6 24V MPFI DOHC Flexible Fuel,8-Speed Automatic,Diamond Black,Diesel Gray / Black,None reported,Yes,2019,36757,31953
+Dodge,Charger Scat Pack,Gasoline,485.0HP 6.4L 8 Cylinder Engine Gasoline Fuel,8-Speed A/T,Silver,Red,None reported,Yes,2019,42626,42000
+Porsche,718 Boxster Base,Gasoline,300.0HP 2.0L 4 Cylinder Engine Gasoline Fuel,A/T,Gray,Black,None reported,Yes,2017,26000,45500
+Nissan,Altima 2.5 SL,Gasoline,182.0HP 2.5L 4 Cylinder Engine Gasoline Fuel,A/T,Black,Black,At least 1 accident or damage reported,Yes,2014,153350,9000
+Ford,Expedition Platinum,Gasoline,3.5L V6 24V PDI DOHC Twin Turbo,10-Speed Automatic,Red,Ceramic,None reported,Yes,2021,51902,57480
+Ford,F-250 Lariat,E85 Flex Fuel,6.2L V8 16V MPFI SOHC Flexible Fuel,6-Speed Automatic,Black,Black,None reported,,2019,35597,47756
+Alfa,Romeo Giulia Quadrifoglio,Gasoline,2.9L V6 24V GDI DOHC Twin Turbo,8-Speed Automatic,Verde,Black,None reported,,2022,1966,75900
+Jeep,Wrangler Unlimited Sahara,Gasoline,2.0L I4 16V GDI DOHC Turbo,8-Speed Automatic,Granite Crystal Clearcoat Metallic,Black,At least 1 accident or damage reported,,2020,61830,39860
+Volvo,XC70 3.2,Gasoline,235.0HP 3.2L Straight 6 Cylinder Engine Gasoline Fuel,6-Speed A/T,White,Beige,,,2008,46700,11400
+Chevrolet,Camaro Base,Gasoline,200.0HP 3.8L V6 Cylinder Engine Gasoline Fuel,A/T,Black,Gray,None reported,Yes,2001,64776,7500
+Audi,A7 Premium Plus,Hybrid,3.0 Liter Turbo,Automatic,Typhoon Gray,Black,None reported,,2020,25361,49998
+Nissan,Armada LE,Gasoline,317.0HP 5.6L 8 Cylinder Engine Gasoline Fuel,A/T,Brown,Black,None reported,Yes,2009,87130,20000
+Land,Rover Range Rover 5.0L Supercharged,Gasoline,510.0HP 5.0L 8 Cylinder Engine Gasoline Fuel,Transmission w/Dual Shift Mode,White,White,None reported,Yes,2016,64000,36995
+Land,Rover Range Rover P530 SE,Gasoline,4.4L V8 32V GDI DOHC Twin Turbo,Automatic,Eiger Grey,Deep Garnet,None reported,Yes,2023,1869,164725
+Jeep,Wrangler Unlimited Rubicon,Gasoline,270.0HP 2.0L 4 Cylinder Engine Gasoline Fuel,8-Speed A/T,Black,Black,None reported,Yes,2020,49990,53000
+Tesla,Model Y Long Range,,425.0HP Electric Motor Electric Fuel System,A/T,Blue,White,None reported,Yes,2020,23100,36495
+Cadillac,Escalade Luxury,Gasoline,420.0HP 6.2L 8 Cylinder Engine Gasoline Fuel,10-Speed A/T,White,Beige,None reported,Yes,2018,53450,49999
+Ford,Explorer Sport Trac XLT,Gasoline,292.0HP 4.6L 8 Cylinder Engine Gasoline Fuel,A/T,Red,Beige,At least 1 accident or damage reported,Yes,2007,228000,3850
+Porsche,911 R,Gasoline,500.0HP 4.0L Flat 6 Cylinder Engine Gasoline Fuel,6-Speed M/T,Purple,Black,None reported,Yes,2016,12454,210000
+Chevrolet,Silverado 2500 LT H/D Extended Cab,Diesel,360.0HP 6.6L 8 Cylinder Engine Diesel Fuel,6-Speed A/T,White,Gray,None reported,Yes,2006,169000,19500
+Mazda,MazdaSpeed Miata MX-5 Base,Gasoline,178.0HP 1.8L 4 Cylinder Engine Gasoline Fuel,6-Speed M/T,Silver,Black,At least 1 accident or damage reported,Yes,2004,33362,17599
+Mercedes-Benz,AMG GT 53 Base,Hybrid,429.0HP 3.0L Straight 6 Cylinder Engine Gasoline/Mild Electric Hybrid,Transmission w/Dual Shift Mode,Black,Black,None reported,Yes,2019,35000,83000
+Ford,F-350 Platinum,Diesel,475.0HP 6.7L 8 Cylinder Engine Diesel Fuel,10-Speed A/T,Silver,Black,None reported,Yes,2022,23850,99750
+Mercedes-Benz,GLC 300 GLC 300,Gasoline,2.0 Liter Turbo,Automatic,Black,Black,None reported,,2022,11875,41598
+Tesla,Model Y Long Range,,425.0HP Electric Motor Electric Fuel System,1-Speed A/T,Black,Black,At least 1 accident or damage reported,Yes,2021,69548,36300
+Nissan,300ZX Base,,,5-Speed M/T,White,Black,None reported,Yes,1993,168000,7000
+Toyota,FJ Cruiser Base,Gasoline,239.0HP 4.0L V6 Cylinder Engine Gasoline Fuel,5-Speed A/T,Black,Black,None reported,Yes,2007,162000,23977
+Lexus,SC 430 Base,Gasoline,300.0HP 4.3L 8 Cylinder Engine Gasoline Fuel,A/T,Black,Black,None reported,Yes,2002,89500,15999
+Volkswagen,Golf R 4-Door,Gasoline,256.0HP 2.0L 4 Cylinder Engine Gasoline Fuel,6-Speed M/T,Black,Black,None reported,Yes,2013,102750,20000
+Buick,Encore GX Essence,Gasoline,1.3L I3 12V GDI DOHC Turbo,Automatic CVT,Summit White,Whisper Beige,None reported,,2022,18185,31755
+GMC,Sierra 1500 SLE Crew Cab,Gasoline,295.0HP 5.3L 8 Cylinder Engine Gasoline Fuel,A/T,Silver,Black,None reported,Yes,2006,167500,14500
+Kia,Optima S,Gasoline,185.0HP 2.4L 4 Cylinder Engine Gasoline Fuel,6-Speed A/T,White,Black,None reported,Yes,2018,74000,15000
+Subaru,BRZ Limited,Gasoline,200.0HP 2.0L 4 Cylinder Engine Gasoline Fuel,6-Speed M/T,Gray,Black,None reported,Yes,2013,46452,22888
+Cadillac,Escalade EXT Base,E85 Flex Fuel,403.0HP 6.2L 8 Cylinder Engine Flex Fuel Capability,6-Speed A/T,Red,Beige,At least 1 accident or damage reported,Yes,2009,155000,16900
+Subaru,Ascent Limited 7-Passenger,Gasoline,260.0HP 2.4L 4 Cylinder Engine Gasoline Fuel,CVT Transmission,White,Beige,None reported,Yes,2022,12700,38500
+Cadillac,ATS 3.6L Luxury,Gasoline,335.0HP 3.6L V6 Cylinder Engine Gasoline Fuel,8-Speed A/T,Red,Beige,None reported,Yes,2016,25000,17999
+Mercedes-Benz,GL-Class GL 450 4MATIC,Gasoline,362.0HP 3.0L V6 Cylinder Engine Gasoline Fuel,7-Speed A/T,Silver,Black,None reported,Yes,2015,47000,30089
+Ford,F-250 XLT,Diesel,450.0HP 6.7L 8 Cylinder Engine Diesel Fuel,A/T,Black,Black,At least 1 accident or damage reported,Yes,2019,92671,50000
+Land,Rover Range Rover P530 SE LWB 7 Seat,Gasoline,523.0HP 4.4L 8 Cylinder Engine Gasoline Fuel,Transmission w/Dual Shift Mode,Black,Beige,None reported,Yes,2023,350,195000
+INFINITI,M37 x,Gasoline,330.0HP 3.7L V6 Cylinder Engine Gasoline Fuel,7-Speed A/T,Gray,Black,None reported,Yes,2012,49000,19900
+Hyundai,Elantra SE,Gasoline,147.0HP 2.0L 4 Cylinder Engine Gasoline Fuel,6-Speed A/T,Gray,Gray,At least 1 accident or damage reported,Yes,2018,32697,15900
+Audi,A8 L 3.0T,Gasoline,333.0HP 3.0L V6 Cylinder Engine Gasoline Fuel,A/T,White,Brown,None reported,Yes,2016,55000,28000
+Mercedes-Benz,Sprinter 2500,Diesel,161.0HP 2.1L 4 Cylinder Engine Diesel Fuel,A/T,White,Black,At least 1 accident or damage reported,Yes,2016,139200,22000
+Porsche,911 GT3,Gasoline,"4L H-6 gasoline direct injection, DOHC, VarioCam Plus variable v","Manual, 6-Spd",GT SILVER,BLACK,None reported,,2018,5989,209000
+BMW,540 i xDrive,Gasoline,335.0HP 3.0L Straight 6 Cylinder Engine Gasoline Fuel,8-Speed A/T,Gray,Black,At least 1 accident or damage reported,Yes,2019,36000,41995
+Lexus,RX 350 F SPORT Appearance,Gasoline,3.5 Liter,Automatic,Obsidian,,None reported,,2021,28262,49998
+GMC,Sierra 2500 Base,E85 Flex Fuel,360.0HP 6.0L 8 Cylinder Engine Flex Fuel Capability,A/T,Silver,Beige,None reported,Yes,2019,58000,36500
+RAM,1500 Tradesman/Express,Gasoline,395.0HP 5.7L 8 Cylinder Engine Gasoline Fuel,A/T,Blue,Gray,At least 1 accident or damage reported,Yes,2017,40200,24000
+Toyota,Tacoma PreRunner,Gasoline,236.0HP 4.0L V6 Cylinder Engine Gasoline Fuel,A/T,Black,Beige,None reported,Yes,2011,149000,18995
+Kia,Optima EX,Gasoline,200.0HP 2.4L 4 Cylinder Engine Gasoline Fuel,6-Speed A/T,White,Beige,None reported,Yes,2012,152520,10900
+RAM,1500 Laramie,Gasoline,5.7L V8 16V MPFI OHV,Automatic,Patriot Blue Pearlcoat,Black,None reported,Yes,2022,18051,47995
+Toyota,4Runner SR5,Gasoline,270.0HP 4.0L V6 Cylinder Engine Gasoline Fuel,A/T,Silver,Black,None reported,Yes,2018,32199,35500
+RAM,1500 TRX,Gasoline,"HEMI 6.2L V-8 intercooled supercharger, premium unleaded, engine","Automatic, 8-Spd",Flame Red Clearcoat,BLACK,None reported,,2022,24058,81900
+BMW,M550 i xDrive,Gasoline,456.0HP 4.4L 8 Cylinder Engine Gasoline Fuel,Transmission w/Dual Shift Mode,Black,Black,None reported,Yes,2019,7580,51500
+Nissan,370Z Touring,Gasoline,332.0HP 3.7L V6 Cylinder Engine Gasoline Fuel,6-Speed M/T,Silver,Orange,None reported,Yes,2009,37500,21500
+Alfa,Romeo Stelvio Base,Gasoline,280.0HP 2.0L 4 Cylinder Engine Gasoline Fuel,A/T,Brown,Brown,None reported,Yes,2018,50000,27500
+Toyota,C-HR LE,Gasoline,2.0L I4 16V MPFI DOHC,Automatic CVT,Gray,Black,At least 1 accident or damage reported,Yes,2020,14065,27671
+Nissan,Titan SV,Gasoline,5.6L V8 32V GDI DOHC,9-Speed Automatic,Black,Black,None reported,,2021,27598,39884
+Chevrolet,Silverado 1500 LT,Gasoline,355.0HP 5.3L 8 Cylinder Engine Gasoline Fuel,A/T,Blue,Gray,None reported,Yes,2019,53433,36950
+Dodge,Durango R/T,Gasoline,5.7L V8 16V MPFI OHV,8-Speed Automatic,White Knuckle Clearcoat,Black,None reported,Yes,2022,14976,49999
+Cadillac,SRX Luxury Collection,E85 Flex Fuel,308.0HP 3.6L V6 Cylinder Engine Flex Fuel Capability,A/T,White,Beige,None reported,Yes,2012,87500,11499
+Ford,Focus RS Base,Gasoline,350.0HP 2.3L 4 Cylinder Engine Gasoline Fuel,6-Speed M/T,Blue,Black,None reported,Yes,2016,49700,31700
+Audi,A6 55 Premium,Hybrid,335.0HP 3.0L V6 Cylinder Engine Gasoline/Mild Electric Hybrid,7-Speed A/T,White,Beige,None reported,Yes,2020,25300,39900
+Jaguar,XF 35t R-Sport,Gasoline,340.0HP 3.0L V6 Cylinder Engine Gasoline Fuel,A/T,Red,Black,At least 1 accident or damage reported,Yes,2017,48000,30000
+Ford,Utility Police Interceptor Base,E85 Flex Fuel,300.0HP 3.7L V6 Cylinder Engine Flex Fuel Capability,A/T,White,Black,At least 1 accident or damage reported,Yes,2013,105000,6600
+Volvo,XC90 Recharge Plug-In Hybrid T8 Inscription 7 Passenger,Hybrid,2.0L I4 16V GDI DOHC Hybrid,8-Speed Automatic,Black,Gray,None reported,,2022,9408,61999
+Ford,F-150 XLT,Gasoline,3.5L V6 24V PDI DOHC Twin Turbo,Automatic,Gray,Medium Light Camel,None reported,Yes,2020,67516,36994
+Audi,S4 4.2 quattro,Gasoline,340.0HP 4.2L 8 Cylinder Engine Gasoline Fuel,6-Speed M/T,Silver,Gray,None reported,Yes,2004,74030,16000
+Lincoln,MKZ Base,Gasoline,263.0HP 3.5L V6 Cylinder Engine Gasoline Fuel,A/T,Black,Black,None reported,Yes,2011,83765,8995
+Ford,Excursion XLS,Diesel,325.0HP 6.0L 8 Cylinder Engine Diesel Fuel,5-Speed A/T,Silver,Gray,At least 1 accident or damage reported,Yes,2004,163000,18000
+BMW,M8 Gran Coupe Competition,Gasoline,617.0HP 4.4L 8 Cylinder Engine Gasoline Fuel,8-Speed A/T,Green,Gray,None reported,Yes,2023,2900,117500
+Jeep,Compass Latitude,Gasoline,158.0HP 2.0L 4 Cylinder Engine Gasoline Fuel,A/T,Black,Black,None reported,Yes,2014,105000,10950
+Mercedes-Benz,SL-Class SL500 Roadster,Gasoline,302.0HP 5.0L 8 Cylinder Engine Gasoline Fuel,A/T,White,Gray,None reported,Yes,2004,46000,18853
+Maserati,Levante S,Gasoline,424.0HP 3.0L V6 Cylinder Engine Gasoline Fuel,8-Speed A/T,Black,Black,None reported,Yes,2017,54423,33950
+Lincoln,MKZ Hybrid Base,Hybrid,188.0HP 2.0L 4 Cylinder Engine Gas/Electric Hybrid,A/T,Blue,Beige,None reported,Yes,2014,78568,15500
+Subaru,Outback 3.0 R VDC Limited,Gasoline,250.0HP 3.0L Flat 6 Cylinder Engine Gasoline Fuel,A/T,Gold,Beige,None reported,Yes,2005,107000,7100
+Mercedes-Benz,SLS AMG Base,Gasoline,6.2L V8 32V MPFI DOHC,7-Speed Automatic with Auto-Shift,Iridium Silver Metallic,Red,None reported,Yes,2012,17941,226000
+Nissan,Murano SL,Gasoline,265.0HP 3.5L V6 Cylinder Engine Gasoline Fuel,CVT Transmission,Gray,Black,At least 1 accident or damage reported,Yes,2010,138700,7000
+BMW,X3 xDrive30i,Gasoline,248.0HP 2.0L 4 Cylinder Engine Gasoline Fuel,Transmission w/Dual Shift Mode,White,Brown,None reported,Yes,2021,15000,39995
+Kia,Sorento Plug-In Hybrid SX Prestige,Plug-In Hybrid,261.0HP 1.6L 4 Cylinder Engine Plug-In Electric/Gas,6-Speed A/T,White,,None reported,Yes,2022,10101,44990
+Rolls-Royce,Ghost Base,Gasoline,563.0HP 6.6L 12 Cylinder Engine Gasoline Fuel,8-Speed A/T,Silver,Black,None reported,Yes,2010,79000,69000
+Chevrolet,Silverado 1500 LT,E85 Flex Fuel,315.0HP 5.3L 8 Cylinder Engine Flex Fuel Capability,6-Speed A/T,Blue,Gray,At least 1 accident or damage reported,Yes,2012,104000,16500
+Jeep,Grand Cherokee Limited,Gasoline,293.0HP 3.6L V6 Cylinder Engine Gasoline Fuel,A/T,Purple,Black,None reported,Yes,2020,47500,31000
+Acura,NSX Base,Hybrid,3.5L V6 24V PDI DOHC Twin Turbo Hybrid,9-Speed Automatic with Auto-Shift,White,Ebony,None reported,,2018,6523,143900
+Audi,Q5 S line Premium,Hybrid,2.0 Liter TFSI,Automatic,Navarre Blue,Gray,None reported,,2022,10120,39998
+Lexus,LX 470 Base,Gasoline,230.0HP 4.7L 8 Cylinder Engine Gasoline Fuel,A/T,White,Beige,None reported,Yes,1999,82000,25000
+Honda,S2000 Base,Gasoline,240.0HP 2.0L 4 Cylinder Engine Gasoline Fuel,6-Speed M/T,Silver,Black,None reported,Yes,2003,101000,28000
+Mazda,CX-30 Preferred,Gasoline,2.5L I4 16V GDI DOHC,6-Speed Automatic,Snowflake White Pearl,Black,None reported,Yes,2020,9927,27518
+Ford,F-250 XLT,E85 Flex Fuel,385.0HP 6.2L 8 Cylinder Engine Flex Fuel Capability,6-Speed A/T,Silver,Gray,At least 1 accident or damage reported,Yes,2016,94300,28999
+Genesis,G70 2.0T,Gasoline,252.0HP 2.0L 4 Cylinder Engine Gasoline Fuel,8-Speed A/T,White,Red,None reported,Yes,2023,2121,40750
+Ford,Shelby GT350R Base,Gasoline,526.0HP 5.2L 8 Cylinder Engine Gasoline Fuel,M/T,Blue,Black,At least 1 accident or damage reported,Yes,2018,18500,77999
+Acura,ILX Premium Package,Gasoline,201.0HP 2.4L 4 Cylinder Engine Gasoline Fuel,A/T,White,Black,None reported,Yes,2019,37900,26000
+Volkswagen,Beetle 2.0T S,Gasoline,174.0HP 2.0L 4 Cylinder Engine Gasoline Fuel,A/T,Black,Gray,None reported,Yes,2019,35340,23000
+Audi,A7 55 Premium Plus,Hybrid,335.0HP 3.0L V6 Cylinder Engine Gasoline/Mild Electric Hybrid,A/T,Gray,Black,None reported,Yes,2022,15000,63000
+Ford,Explorer Platinum,Gasoline,3.0L V6 24V GDI DOHC Twin Turbo,10-Speed Automatic,Black,Light Slate,None reported,Yes,2021,64957,39979
+Lexus,LC 500 Base,Gasoline,471.0HP 5.0L 8 Cylinder Engine Gasoline Fuel,10-Speed A/T,Blue,White,None reported,Yes,2021,915,159000
+Mercedes-Benz,C-Class C 300,Gasoline,2.0 Liter Turbo,Automatic,Black,Black,None reported,,2019,76422,28998
+Ford,Fusion SE,Gasoline,175.0HP 2.5L 4 Cylinder Engine Gasoline Fuel,6-Speed A/T,Black,Black,None reported,Yes,2011,114323,6000
+Audi,A3 2.0 TDI Premium Plus,Diesel,150.0HP 2.0L 4 Cylinder Engine Diesel Fuel,6-Speed A/T,Black,Black,At least 1 accident or damage reported,Yes,2015,83000,18999
+Dodge,Ram 1500 SLT Mega Cab,Gasoline,345.0HP 5.7L 8 Cylinder Engine Gasoline Fuel,5-Speed A/T,Gray,Gray,At least 1 accident or damage reported,Yes,2006,201509,11000
+Land,Rover Defender X-Dynamic SE,Hybrid,3.0 Liter,Automatic,Eiger Grey,,None reported,,2023,6204,79998
+Toyota,RAV4 Hybrid XLE,Hybrid,219.0HP 2.5L 4 Cylinder Engine Gas/Electric Hybrid,CVT Transmission,Gray,Gray,None reported,Yes,2019,54000,33000
+Lamborghini,Huracan Tecnica Coupe,Gasoline,"5.2L V-10 gasoline direct injection, DOHC, variable valve contro",Automatic,Bianco Monocerus,Nero Ade,None reported,,2023,278,359991
+Toyota,Camry Hybrid XLE,Hybrid,208.0HP 2.5L 4 Cylinder Engine Gas/Electric Hybrid,A/T,White,Beige,None reported,Yes,2018,22000,29500
+Ford,Transit-350 XLT,Gasoline,275.0HP 3.7L V6 Cylinder Engine Gasoline Fuel,6-Speed A/T,Silver,Gray,None reported,Yes,2015,143000,22500
+GMC,Terrain SLT,Gasoline,2.0L I4 16V GDI DOHC Turbo,9-Speed Automatic,Red Quartz Tintcoat,Medium Ash Gray,At least 1 accident or damage reported,Yes,2019,60807,25925
+Audi,R8 5.2 V10 performance,Gasoline,5.2L V10 40V PDI DOHC,7-Speed Automatic with Auto-Shift,Daytona Gray Pearl Effect w/ Black Roof,Black / Express Red,None reported,,2020,12245,187900
+Toyota,Sequoia Limited,E85 Flex Fuel,381.0HP 5.7L 8 Cylinder Engine Flex Fuel Capability,6-Speed A/T,Silver,Gray,None reported,Yes,2017,67000,37999
+Porsche,911 Carrera C2S,Gasoline,355.0HP 3.8L Flat 6 Cylinder Engine Gasoline Fuel,6-Speed M/T,Silver,Black,None reported,Yes,2005,104000,44800
+Land,Rover Range Rover Sport 5.0L Supercharged Dynamic,Gasoline,510.0HP 5.0L 8 Cylinder Engine Gasoline Fuel,Transmission w/Dual Shift Mode,Black,Beige,None reported,Yes,2017,53000,47500
+Mercedes-Benz,G-Class G 550 4MATIC,Gasoline,416.0HP 4.0L 8 Cylinder Engine Gasoline Fuel,7-Speed A/T,Blue,Black,None reported,Yes,2016,51354,73000
+Ford,F-250 Lariat,Diesel,440.0HP 6.7L 8 Cylinder Engine Diesel Fuel,6-Speed A/T,White,Black,None reported,Yes,2017,50780,61000
+BMW,M3 Base,Gasoline,414.0HP 4.0L 8 Cylinder Engine Gasoline Fuel,6-Speed M/T,Gray,Black,None reported,Yes,2008,133500,18500
+Nissan,Pathfinder Silver,Gasoline,266.0HP 4.0L V6 Cylinder Engine Gasoline Fuel,Transmission w/Dual Shift Mode,Black,Black,None reported,Yes,2012,206000,5000
+Audi,A6 55 Premium,Hybrid,335.0HP 3.0L V6 Cylinder Engine Gasoline/Mild Electric Hybrid,7-Speed A/T,Black,Black,None reported,Yes,2019,10832,42500
+Audi,A5 2.0T Premium Plus,Gasoline,248.0HP 2.0L 4 Cylinder Engine Gasoline Fuel,7-Speed A/T,Gray,Black,None reported,Yes,2019,23827,34995
+Porsche,Panamera 4 Platinum Edition,Gasoline,"2.9L V-6 gasoline direct injection, DOHC, variable valve control","Automatic, 8-Spd PDK Dual-Clutch",Chalk,BLACK,None reported,,2022,10627,99000
+Volvo,C70 T5,Gasoline,227.0HP 2.5L 5 Cylinder Engine Gasoline Fuel,Transmission w/Dual Shift Mode,Red,Beige,At least 1 accident or damage reported,Yes,2011,199000,5500
+Chevrolet,Camaro ZL1,Gasoline,650.0HP 6.2L 8 Cylinder Engine Gasoline Fuel,6-Speed M/T,Black,Black,At least 1 accident or damage reported,Yes,2018,13500,54000
+Hummer,H3 Base,Gasoline,242.0HP 3.7L 5 Cylinder Engine Gasoline Fuel,4-Speed A/T,Blue,Black,At least 1 accident or damage reported,Yes,2007,137333,10000
+Toyota,Corolla LE,Gasoline,130.0HP 1.8L 4 Cylinder Engine Gasoline Fuel,M/T,Beige,Beige,At least 1 accident or damage reported,Yes,2003,124756,4995
+BMW,430 Gran Coupe i xDrive,Gasoline,2.0 Liter DOHC T/C,Automatic,Carbon Black Metallic,Black,None reported,,2018,29025,29998
+Mazda,Mazda3 Touring,Gasoline,184.0HP 2.5L 4 Cylinder Engine Gasoline Fuel,Transmission w/Dual Shift Mode,Blue,Black,None reported,Yes,2018,28333,20500
+BMW,X6 xDrive35i,Gasoline,300.0HP 3.0L Straight 6 Cylinder Engine Gasoline Fuel,6-Speed A/T,White,Black,None reported,Yes,2009,92008,12500
+Jaguar,XF S,Gasoline,380.0HP 3.0L V6 Cylinder Engine Gasoline Fuel,Transmission w/Dual Shift Mode,Gray,Red,None reported,Yes,2017,55000,34000
+Audi,A8 L 55,Hybrid,335.0HP 3.0L V6 Cylinder Engine Gasoline/Mild Electric Hybrid,8-Speed A/T,Black,Brown,None reported,Yes,2019,39000,50000
+Jeep,Wrangler S,,,5-Speed M/T,Blue,Gray,None reported,Yes,1994,50750,15000
+BMW,X7 xDrive50i,Gasoline,4.4 Liter GDI DOHC Twin Turbo,Automatic,Black,Blk,None reported,,2019,31157,65998
+McLaren,570S Spider,Gasoline,3.8L V8 32V MPFI DOHC Twin Turbo,7-Speed Automatic with Auto-Shift,Vega Blue,Black,None reported,,2018,8984,171900
+Hyundai,Sonata SE,Gasoline,200.0HP 2.4L 4 Cylinder Engine Gasoline Fuel,A/T,Red,Black,At least 1 accident or damage reported,Yes,2013,43903,12500
+Chevrolet,Corvette Base,Gasoline,400.0HP 6.0L 8 Cylinder Engine Gasoline Fuel,6-Speed A/T,Silver,Beige,At least 1 accident or damage reported,Yes,2007,65000,33885
+Mercedes-Benz,E-Class E 350,Gasoline,302.0HP 3.5L V6 Cylinder Engine Gasoline Fuel,7-Speed A/T,Red,Beige,None reported,Yes,2014,35000,29998
+Ford,Edge SEL,Gasoline,2.0L I4 16V GDI DOHC Turbo,8-Speed Automatic,White Platinum Tri-Coat Metallic,Ebony,None reported,,2019,26465,24998
+RAM,1500 Laramie,Gasoline,5.7L V8 16V MPFI OHV,8-Speed Automatic,Delmonico Red Pearlcoat,Black,None reported,Yes,2020,10458,48815
+Mercedes-Benz,E-Class E 400,Gasoline,329.0HP 3.0L V6 Cylinder Engine Gasoline Fuel,A/T,White,Beige,None reported,Yes,2018,28690,38880
+Buick,Enclave Avenir,Gasoline,3.6L V6 24V GDI DOHC,9-Speed Automatic,Dark Slate Metallic,Ebony / Ebony Accents,None reported,Yes,2019,121521,26772
+Land,Rover Defender 110 SE,Hybrid,395.0HP 3.0L Straight 6 Cylinder Engine Gasoline/Mild Electric Hybrid,8-Speed A/T,Green,Black,,,2020,29700,68000
+Dodge,Challenger SRT8 392,,,6-Speed M/T,Black,Black,None reported,Yes,2012,33700,33500
+Lincoln,Nautilus Reserve,Gasoline,2.0L I4 16V GDI DOHC Turbo,8-Speed Automatic,Black,Ebony,None reported,,2021,19291,44340
+Mercedes-Benz,C-Class C 63 AMG,Gasoline,451.0HP 6.3L 8 Cylinder Engine Gasoline Fuel,7-Speed A/T,Silver,Black,At least 1 accident or damage reported,Yes,2012,103000,40000
+Mercedes-Benz,E-Class E 400,Gasoline,329.0HP 3.0L V6 Cylinder Engine Gasoline Fuel,7-Speed A/T,White,Beige,At least 1 accident or damage reported,Yes,2016,77000,24000
+Audi,RS 7 4.0T Prestige,Gasoline,560.0HP 4.0L 8 Cylinder Engine Gasoline Fuel,8-Speed A/T,White,Black,At least 1 accident or damage reported,Yes,2014,66150,47995
+Mercedes-Benz,SL-Class SL500 Roadster,Gasoline,302.0HP 5.0L 8 Cylinder Engine Gasoline Fuel,A/T,Gold,Beige,None reported,Yes,2003,26190,22000
+Jeep,Wrangler Sport,Gasoline,181.0HP 4.0L Straight 6 Cylinder Engine Gasoline Fuel,5-Speed M/T,White,Black,At least 1 accident or damage reported,Yes,2001,171000,15000
+Mercedes-Benz,AMG G 63 4MATIC,Gasoline,577.0HP 4.0L 8 Cylinder Engine Gasoline Fuel,Transmission w/Dual Shift Mode,Black,Black,,,2022,2000,244896
+BMW,650 i,Gasoline,445.0HP 4.4L 8 Cylinder Engine Gasoline Fuel,Transmission w/Dual Shift Mode,White,Beige,None reported,Yes,2014,40000,34000
+Volkswagen,New Beetle GLS,Gasoline,115.0HP 2.0L 4 Cylinder Engine Gasoline Fuel,4-Speed A/T,Yellow,Yellow,None reported,Yes,2001,63250,12000
+Audi,A4 2.0T Premium quattro,Gasoline,211.0HP 2.0L 4 Cylinder Engine Gasoline Fuel,A/T,White,Black,None reported,Yes,2011,181000,5500
+Mercedes-Benz,GLE 350 Base 4MATIC,Gasoline,255.0HP 2.0L 4 Cylinder Engine Gasoline Fuel,9-Speed A/T,White,Beige,None reported,Yes,2022,24500,82150
+Volkswagen,Golf GTI 2.0T Autobahn 4-Door,Gasoline,210.0HP 2.0L 4 Cylinder Engine Gasoline Fuel,6-Speed M/T,Gray,Black,None reported,Yes,2015,85385,15550
+Chevrolet,Trailblazer RS,Gasoline,155.0HP 1.3L 3 Cylinder Engine Gasoline Fuel,9-Speed A/T,Blue,Black,None reported,Yes,2023,10000,32000
+Chevrolet,Silverado 3500 LTZ,Diesel,445.0HP 6.6L 8 Cylinder Engine Diesel Fuel,10-Speed A/T,Silver,Gray,None reported,Yes,2022,85200,67500
+Acura,MDX 3.5L w/Advance & Entertainment Pkgs,Gasoline,3.5L V6 24V GDI SOHC,9-Speed Automatic,Gray,Graystone,At least 1 accident or damage reported,,2017,79884,24840
+Chevrolet,Express 3500 Base,Gasoline,323.0HP 6.0L 8 Cylinder Engine Gasoline Fuel,A/T,White,Gray,None reported,Yes,2008,144000,22000
+Kia,Niro Plug-In Hybrid EX,Plug-In Hybrid,180.0HP 1.6L 4 Cylinder Engine Plug-In Electric/Gas,A/T,Black,Black,None reported,Yes,2023,9400,31500
+BMW,540 i xDrive,Gasoline,2.0 Liter Turbo,Automatic,White,Black,None reported,,2020,37426,39998
+Mercury,Marauder Base,Gasoline,302.0HP 4.6L 8 Cylinder Engine Gasoline Fuel,Transmission Overdrive Switch,Silver,Black,None reported,Yes,2004,56600,23000
+Toyota,Mirai Base,,151.0HP Electric Motor Hydrogen Fuel,A/T,Silver,Black,None reported,Yes,2016,40000,9500
+Nissan,Armada SL,Gasoline,400.0HP 5.6L 8 Cylinder Engine Gasoline Fuel,7-Speed A/T,Silver,Black,At least 1 accident or damage reported,Yes,2021,67800,36500
+Mercedes-Benz,S-Class S 63 AMG,Gasoline,518.0HP 6.2L 8 Cylinder Engine Gasoline Fuel,A/T,Black,Black,None reported,Yes,2008,93000,17800
+BMW,X7 xDrive40i,Hybrid,3.0 Liter Turbo,Automatic,Blue,Tan,None reported,,2021,30309,63598
+BMW,750 i,Gasoline,400.0HP 4.4L 8 Cylinder Engine Gasoline Fuel,A/T,White,Brown,None reported,Yes,2009,74600,15000
+Porsche,911 Carrera,Gasoline,379.0HP 3.0L Flat 6 Cylinder Engine Gasoline Fuel,8-Speed A/T,Green,Black,None reported,Yes,2022,2950,131000
+Lincoln,Navigator Reserve,Gasoline,450.0HP 3.5L V6 Cylinder Engine Gasoline Fuel,10-Speed A/T,Black,Gray,At least 1 accident or damage reported,Yes,2020,68000,55999
+Land,Rover Range Rover HSE SWB,Hybrid,395.0HP 3.0L Straight 6 Cylinder Engine Gasoline/Mild Electric Hybrid,8-Speed A/T,Gray,Gray,None reported,Yes,2020,41500,68000
+Toyota,Highlander XLE,Gasoline,295.0HP 3.5L V6 Cylinder Engine Gasoline Fuel,Transmission w/Dual Shift Mode,Gray,Black,None reported,Yes,2022,4437,42000
+Mercedes-Benz,SLK-Class SLK 350,Gasoline,268.0HP 3.5L V6 Cylinder Engine Gasoline Fuel,7-Speed A/T,Red,Beige,None reported,Yes,2008,120800,13900
+Jaguar,XJ8 L,Gasoline,300.0HP 4.2L 8 Cylinder Engine Gasoline Fuel,6-Speed A/T,White,Beige,None reported,Yes,2006,78049,13980
+Mercedes-Benz,Sprinter 2500 Standard Roof,Diesel,188.0HP 3.0L V6 Cylinder Engine Diesel Fuel,A/T,Gray,Black,None reported,Yes,2022,16113,111000
+Jeep,Grand Cherokee L Laredo,Gasoline,3.6L V6 24V MPFI DOHC,Automatic,Bright White Clearcoat,Global Black,,,2022,22109,43389
+Toyota,Highlander Hybrid Limited Platinum,Hybrid,306.0HP 3.5L V6 Cylinder Engine Gas/Electric Hybrid,CVT Transmission,Silver,Black,None reported,Yes,2019,46000,40000
+Ford,Maverick XLT,Hybrid,191.0HP 2.5L 4 Cylinder Engine Gas/Electric Hybrid,CVT Transmission,Blue,Gray,None reported,Yes,2022,52000,28000
+BMW,X3 xDrive28i,Gasoline,240.0HP 2.0L 4 Cylinder Engine Gasoline Fuel,Transmission w/Dual Shift Mode,White,Beige,At least 1 accident or damage reported,Yes,2015,92984,17000
+Chevrolet,Camaro 1LT,Gasoline,312.0HP 3.6L V6 Cylinder Engine Gasoline Fuel,A/T,Blue,Black,None reported,Yes,2011,111000,10900
+Jeep,Wrangler SE,Gasoline,120.0HP 2.5L 4 Cylinder Engine Gasoline Fuel,5-Speed M/T,Red,,None reported,Yes,1999,137790,12000
+Porsche,Taycan Base,,375.0HP Electric Motor Electric Fuel System,2-Speed A/T,White,Beige,None reported,Yes,2021,6900,79999
+Audi,A8 4.0T,Gasoline,420.0HP 4.0L 8 Cylinder Engine Gasoline Fuel,Transmission w/Dual Shift Mode,Black,Black,At least 1 accident or damage reported,Yes,2014,96238,22500
+Chevrolet,Camaro 2LT,Gasoline,304.0HP 3.6L V6 Cylinder Engine Gasoline Fuel,6-Speed A/T,Black,Black,At least 1 accident or damage reported,Yes,2010,86170,17000
+Toyota,Highlander XLE,Gasoline,270.0HP 3.5L V6 Cylinder Engine Gasoline Fuel,A/T,Silver,Gray,At least 1 accident or damage reported,Yes,2015,68575,26000
+Audi,S5 3.0 Premium Plus,Gasoline,333.0HP 3.0L V6 Cylinder Engine Gasoline Fuel,7-Speed A/T,White,Gray,None reported,Yes,2012,61450,19500
+BMW,535 i xDrive,Gasoline,300.0HP 3.0L Straight 6 Cylinder Engine Gasoline Fuel,8-Speed A/T,Blue,Gray,At least 1 accident or damage reported,Yes,2015,58664,20950
+Ford,Expedition Timberline,Gasoline,3.5L V6 24V PDI DOHC Twin Turbo,10-Speed Automatic,Dark Matter Metallic,Black Onyx,At least 1 accident or damage reported,Yes,2023,8911,77430
+RAM,1500 Rebel,Gasoline,395.0HP 5.7L 8 Cylinder Engine Gasoline Fuel,A/T,White,Black,At least 1 accident or damage reported,Yes,2018,54800,37050
+GMC,Yukon Denali Ultimate,Gasoline,420.0HP 6.2L 8 Cylinder Engine Gasoline Fuel,10-Speed A/T,White,Gold,None reported,Yes,2023,9978,93999
+GMC,Sierra 1500 SLT,Gasoline,355.0HP 5.3L 8 Cylinder Engine Gasoline Fuel,8-Speed A/T,Gray,Black,None reported,Yes,2016,99500,27995
+Jeep,Grand Cherokee L Limited,Gasoline,3.6L V6 24V MPFI DOHC,8-Speed Automatic,Metallic,Global Black,None reported,,2021,25968,38405
+BMW,M4 Competition,Gasoline,503.0HP 3.0L Straight 6 Cylinder Engine Gasoline Fuel,A/T,White,Blue,None reported,Yes,2023,3950,83500
+Porsche,911 Carrera S,Gasoline,400.0HP 3.8L Flat 6 Cylinder Engine Gasoline Fuel,7-Speed A/T,Black,Brown,None reported,Yes,2014,30000,78500
+Ferrari,488 Spider Base,Gasoline,660.0HP 3.9L 8 Cylinder Engine Gasoline Fuel,Transmission w/Dual Shift Mode,Red,Black,None reported,Yes,2019,13900,315000
+RAM,2500 Tradesman,Diesel,350.0HP 6.7L Straight 6 Cylinder Engine Diesel Fuel,6-Speed A/T,Gray,Black,None reported,Yes,2018,52000,50000
+Tesla,Model Y Long Range,,425.0HP Electric Motor Electric Fuel System,A/T,Blue,Black,None reported,Yes,2022,12055,44400
+Chevrolet,Camaro 1LT,Gasoline,275.0HP 2.0L 4 Cylinder Engine Gasoline Fuel,A/T,Yellow,Black,None reported,Yes,2017,74000,19800
+BMW,X6 xDrive40i,Gasoline,3.0 Liter Turbo,Automatic,Blue,Black,None reported,,2020,45076,57998
+INFINITI,Q70 3.7X,Gasoline,330.0HP 3.7L V6 Cylinder Engine Gasoline Fuel,7-Speed A/T,Black,Black,None reported,Yes,2014,33500,23000
+Lamborghini,Huracan EVO Base,Gasoline,5.2L V10 40V GDI DOHC,7-Speed Automatic with Auto-Shift,Nero Noctis,Nero Ade,None reported,Yes,2020,6246,267950
+Audi,S4 3.0T Premium Plus,Gasoline,333.0HP 3.0L V6 Cylinder Engine Gasoline Fuel,6-Speed M/T,Gray,Black,At least 1 accident or damage reported,Yes,2014,106000,23000
+Toyota,4Runner TRD Sport,Gasoline,270.0HP 4.0L V6 Cylinder Engine Gasoline Fuel,A/T,Green,Black,None reported,Yes,2023,11400,46000
+Lexus,RC F Base,Gasoline,467.0HP 5.0L 8 Cylinder Engine Gasoline Fuel,8-Speed A/T,Silver,Gray,None reported,Yes,2015,51400,43000
+Maserati,Levante Modena,Gasoline,3.0L V6 24V GDI DOHC Twin Turbo,8-Speed Automatic,Blu,Black,None reported,Yes,2023,5409,88950
+Maserati,MC20 Base,Gasoline,3.0L V6 24V PDI DOHC Twin Turbo,8-Speed Automatic with Auto-Shift,Matte White,Black,None reported,Yes,2022,1087,279000
+Mazda,Mazda6 Touring,Gasoline,187.0HP 2.5L 4 Cylinder Engine Gasoline Fuel,A/T,White,Black,None reported,Yes,2020,78700,18000
+Mazda,Mazda6 i Touring,Gasoline,184.0HP 2.5L 4 Cylinder Engine Gasoline Fuel,6-Speed M/T,White,Beige,At least 1 accident or damage reported,Yes,2015,124000,12900
+Toyota,Highlander Limited,Gasoline,270.0HP 3.5L V6 Cylinder Engine Gasoline Fuel,5-Speed A/T,White,Gray,At least 1 accident or damage reported,Yes,2011,106000,16600
+Mazda,Protege DX,,,A/T,Gray,,At least 1 accident or damage reported,Yes,1993,94200,2500
+Chevrolet,Suburban 1500 LT,Gasoline,355.0HP 5.3L 8 Cylinder Engine Gasoline Fuel,6-Speed A/T,Black,,At least 1 accident or damage reported,Yes,2015,179200,16000
+Cadillac,DeVille Base,,,A/T,White,Blue,None reported,Yes,1994,47000,5990
+Audi,A4 2.0T Premium,Gasoline,211.0HP 2.0L 4 Cylinder Engine Gasoline Fuel,8-Speed A/T,Black,Black,None reported,Yes,2012,125000,10500
+Volkswagen,Golf GTI 2.0T SE 4-Door,Gasoline,210.0HP 2.0L 4 Cylinder Engine Gasoline Fuel,6-Speed M/T,Gray,Black,None reported,Yes,2016,87892,16000
+INFINITI,QX56 Base,Gasoline,400.0HP 5.6L 8 Cylinder Engine Gasoline Fuel,Transmission w/Dual Shift Mode,White,Beige,None reported,Yes,2012,110000,15600
+Audi,Q7 3.0T Premium Plus,Gasoline,280.0HP 3.0L V6 Cylinder Engine Gasoline Fuel,8-Speed A/T,Black,Black,,,2015,98527,9995
+Dodge,Viper SRT-10,Gasoline,500.0HP 8.3L 10 Cylinder Engine Gasoline Fuel,6-Speed M/T,Silver,Black,None reported,Yes,2003,10800,65499
+Subaru,Impreza WRX Premium,Gasoline,265.0HP 2.5L 4 Cylinder Engine Gasoline Fuel,5-Speed M/T,White,Black,None reported,Yes,2014,55000,30000
+Honda,Ridgeline RTL-E,Gasoline,3.5L V6 24V GDI SOHC,9-Speed Automatic,Radiant Red Metallic II,Black,None reported,,2022,9642,38999
+Audi,S4 3.0T Premium Plus,Gasoline,3.0L V6 24V GDI DOHC Turbo,8-Speed Automatic,Tango Red Metallic,Black,None reported,Yes,2020,23823,49995
+Porsche,718 Spyder Base,Gasoline,414.0HP 4.0L Flat 6 Cylinder Engine Gasoline Fuel,6-Speed M/T,White,Black,None reported,Yes,2022,4700,134000
+Hyundai,Genesis 4.6,Gasoline,378.0HP 4.6L 8 Cylinder Engine Gasoline Fuel,Transmission w/Dual Shift Mode,White,Beige,None reported,Yes,2010,120321,10500
+Honda,Pilot EX-L,Gasoline,280.0HP 3.5L V6 Cylinder Engine Gasoline Fuel,A/T,White,Black,None reported,Yes,2020,44000,34999
+Ford,Mustang Mach-E GT,,Electric,1-Speed Automatic,Star White,Black Onyx,None reported,,2022,7661,49599
+Cadillac,CT6-V 4.2L Blackwing Twin Turbo,Gasoline,4.2L V8 32V GDI DOHC Twin Turbo,10-Speed Automatic,Manhattan Noir Metallic,Jet Black,None reported,,2019,8074,76700
+Toyota,Highlander XLE,Gasoline,2.4L I4 16V PDI DOHC Turbo,8-Speed Automatic,Ruby Flare Pearl,Black,None reported,,2023,8727,44596
+Chevrolet,Camaro 2SS,Gasoline,455.0HP 6.2L 8 Cylinder Engine Gasoline Fuel,6-Speed M/T,Gray,Black,At least 1 accident or damage reported,Yes,2018,75151,45000

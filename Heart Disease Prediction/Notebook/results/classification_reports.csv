@@ -1,0 +1,13 @@
+Model,Class_or_Avg,Precision,Recall,F1-Score,Support
+Logistic Regression,No Heart Disease (0),0.9355,0.8788,0.9062,33
+Logistic Regression,Heart Disease (1),0.8667,0.9286,0.8966,28
+Logistic Regression,macro avg,0.9011,0.9037,0.9014,61
+Logistic Regression,weighted avg,0.9039,0.9016,0.9018,61
+Decision Tree,No Heart Disease (0),0.8276,0.7273,0.7742,33
+Decision Tree,Heart Disease (1),0.7188,0.8214,0.7667,28
+Decision Tree,macro avg,0.7732,0.7744,0.7704,61
+Decision Tree,weighted avg,0.7776,0.7705,0.7707,61
+Random Forest,No Heart Disease (0),0.9333,0.8485,0.8889,33
+Random Forest,Heart Disease (1),0.8387,0.9286,0.8814,28
+Random Forest,macro avg,0.886,0.8885,0.8851,61
+Random Forest,weighted avg,0.8899,0.8852,0.8854,61

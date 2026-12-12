@@ -1,0 +1,96 @@
+Selected Features
+numerical__model_year
+numerical__milage
+categorical__brand_Acura
+categorical__brand_Bentley
+categorical__brand_Buick
+categorical__brand_Chrysler
+categorical__brand_Dodge
+categorical__brand_Honda
+categorical__brand_Hyundai
+categorical__brand_INFINITI
+categorical__brand_Lamborghini
+categorical__brand_Land
+categorical__brand_MINI
+categorical__brand_Mazda
+categorical__brand_Mercedes-Benz
+categorical__brand_Mitsubishi
+categorical__brand_Nissan
+categorical__brand_Pontiac
+categorical__brand_Porsche
+categorical__brand_RAM
+categorical__brand_Rivian
+categorical__brand_Subaru
+categorical__brand_Tesla
+categorical__brand_Toyota
+categorical__brand_Volkswagen
+categorical__brand_Volvo
+categorical__brand_infrequent_sklearn
+categorical__model_911 Carrera
+categorical__model_911 Carrera S
+categorical__model_E-Class E 350 4MATIC
+categorical__model_M4 Base
+categorical__model_R1S Adventure Package
+categorical__model_infrequent_sklearn
+categorical__fuel_type_Diesel
+categorical__fuel_type_E85 Flex Fuel
+categorical__fuel_type_Gasoline
+categorical__fuel_type_Hybrid
+categorical__fuel_type_Unknown
+categorical__engine_211.0HP 2.0L 4 Cylinder Engine Gasoline Fuel
+categorical__engine_240.0HP 2.0L 4 Cylinder Engine Gasoline Fuel
+categorical__engine_268.0HP 3.5L V6 Cylinder Engine Gasoline Fuel
+categorical__engine_3.0 Liter
+categorical__engine_3.0 Liter Turbo
+categorical__engine_3.5L V6 24V PDI DOHC Twin Turbo
+categorical__engine_300.0HP 3.0L Straight 6 Cylinder Engine Gasoline Fuel
+categorical__engine_320.0HP 5.3L 8 Cylinder Engine Flex Fuel Capability
+categorical__engine_383.0HP 5.7L 8 Cylinder Engine Gasoline Fuel
+categorical__engine_395.0HP 3.0L Straight 6 Cylinder Engine Gasoline/Mild Electric Hybrid
+categorical__engine_4.0L V8 32V GDI DOHC Twin Turbo
+categorical__engine_420.0HP 6.2L 8 Cylinder Engine Gasoline Fuel
+categorical__engine_425.0HP 3.0L Straight 6 Cylinder Engine Gasoline Fuel
+categorical__engine_490.0HP 6.2L 8 Cylinder Engine Gasoline Fuel
+categorical__engine_5.7L V8 16V MPFI OHV
+categorical__engine_6.2L V8 16V GDI OHV
+categorical__engine_835.0HP Electric Motor Electric Fuel System
+categorical__engine_Unknown
+categorical__engine_infrequent_sklearn
+categorical__transmission_1-Speed A/T
+categorical__transmission_10-Speed A/T
+categorical__transmission_10-Speed Automatic
+categorical__transmission_4-Speed A/T
+categorical__transmission_5-Speed A/T
+categorical__transmission_5-Speed M/T
+categorical__transmission_6-Speed A/T
+categorical__transmission_6-Speed M/T
+categorical__transmission_7-Speed A/T
+categorical__transmission_7-Speed Automatic with Auto-Shift
+categorical__transmission_8-Speed A/T
+categorical__transmission_8-Speed Automatic
+categorical__transmission_9-Speed A/T
+categorical__transmission_9-Speed Automatic
+categorical__transmission_A/T
+categorical__transmission_Automatic
+categorical__transmission_CVT Transmission
+categorical__transmission_M/T
+categorical__transmission_Transmission w/Dual Shift Mode
+categorical__transmission_infrequent_sklearn
+categorical__ext_col_Beige
+categorical__ext_col_Gold
+categorical__ext_col_Red
+categorical__ext_col_Silver
+categorical__ext_col_Unknown
+categorical__ext_col_infrequent_sklearn
+categorical__int_col_Beige
+categorical__int_col_Black
+categorical__int_col_Gray
+categorical__int_col_Jet Black
+categorical__int_col_Orange
+categorical__int_col_Red
+categorical__int_col_White
+categorical__int_col_infrequent_sklearn
+categorical__accident_At least 1 accident or damage reported
+categorical__accident_None reported
+categorical__clean_title_Unknown
+categorical__clean_title_Yes

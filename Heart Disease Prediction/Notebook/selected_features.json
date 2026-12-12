@@ -1,0 +1,39 @@
+{
+  "k_best": 12,
+  "selected_features": [
+    "chol",
+    "thalach",
+    "oldpeak",
+    "ca",
+    "sex",
+    "exang",
+    "slope",
+    "cp_2.0",
+    "cp_3.0",
+    "cp_4.0",
+    "thal_3.0",
+    "thal_7.0"
+  ],
+  "all_processed_features": [
+    "age",
+    "trestbps",
+    "chol",
+    "thalach",
+    "oldpeak",
+    "ca",
+    "sex",
+    "fbs",
+    "exang",
+    "slope",
+    "cp_1.0",
+    "cp_2.0",
+    "cp_3.0",
+    "cp_4.0",
+    "restecg_0.0",
+    "restecg_1.0",
+    "restecg_2.0",
+    "thal_3.0",
+    "thal_6.0",
+    "thal_7.0"
+  ]
+}
